@@ -1,13 +1,6 @@
-
-# .venv/
-# venv/
-# __pycache__/
-# *.pyc
-# .env
-# .env.*
-# .streamlit/secrets.toml
 .env
 .venv/
 venv/
 __pycache__/
 *.pyc
+.streamlit/secrets.toml
