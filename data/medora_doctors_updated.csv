@@ -1,0 +1,416 @@
+doctor_id,doctor_name,designation,qualification,specialty,hospital_locations,availability,contact,rating
+67,Dr. Kuldeep Shetty,Consultant,"MBBS, MD (General Medicine), DM (Neurology), Fellowship (Movement Disorders)",Neurology,"Mazumdar Shaw Medical Centre, Bangalore",12th Jan,8067506836.0,4.0
+101956,Dr. Murali Mohan B V,Senior Consultant,"MBBS, MRCP (Respiratory Medicine), MD (General Medicine)",Pulmonology,"Mazumdar Shaw Medical Centre, Bangalore",8th Jan,8067506836.0,4.0
+101898,Dr. Amol A Ashtekar,Consultant,"MBBS, DNB (Pulmonary Medicine)",Pulmonology,"Narayana Clinic, JP Nagar",7th Jan,,4.0
+784,Dr. Gayathri Gopalakrishnan,Senior Consultant,"MBBS, MD (General Medicine), DrNB (Gastroenterology)",Medical Gastroenterology,"Narayana Clinic, Jayanagar",6th Jan,8067506836.0,4.0
+674,Dr. Devi Prasad Shetty,Founder & Chairman,"MBBS, MS (General Surgery), FRCS (Cardiac Thoracic Surgery)",Paediatric & Congenital Heart Surgery; Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",5th Jan,8067506836.0,4.0
+2541,Dr. Uday Nagesh Shivaji,Senior Clinician Scientist,"MBBS, FRCPS (Gastroenterology and Hepatology), FRCP (Gastroenterology)",Medical Gastroenterology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, HSR Layout",5th Jan,8067506836.0,4.0
+101,Dr. Kranti Shreesh Khadilkar,Consultant,"MBBS, MD (General Medicine), DM (Endocrinology & Diabetology)","Endocrinology, Diabetes & Metabolic Medicine","Mazumdar Shaw Medical Centre, Bangalore",4th Jan,8067506836.0,4.0
+501,Dr. Basavaraj G S,Senior Consultant,"MBBS, MD (General Medicine), DM (Endocrinology & Diabetology)","Endocrinology, Diabetes & Metabolic Medicine","Narayana Multispeciality Hospital, HSR Bangalore | Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, Electronic City | Narayana Clinic, Manipal County",4th Jan,8067506836.0,4.0
+1190,Dr. Robbie K George,Senior Consultant,"MBBS, DNB (General Surgery), MS (General Surgery), FRCS (General Surgery)",Vascular & Endovascular Surgery,"Mazumdar Shaw Medical Centre, Bangalore",4th Jan,8067506836.0,4.0
+62,Dr. Vikram Huded,"Senior Consultant, Director","MBBS, MD (General Medicine), DM (Neurology), Fellowship (Interventional Neuroradiology), Fellowship (Interventional Neurology)",Interventional Neurology,"Mazumdar Shaw Medical Centre, Bangalore",4th Jan,8067506836.0,4.0
+2360,Dr. Atul Surendra Prabhu,Consultant,"MBBS, MD (Paediatrics), Fellowship (Electrophysiology), FNB (Paediatric Cardiology)",Paediatric Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",4th Jan,8067506836.0,4.0
+105059,Dr. Gayathri T,Consultant,"MBBS, DNB (ENT)",E.N.T,"Narayana Clinic, Chandapura",2nd Jan,,4.0
+105036,Dr. Surabhi D,Consultant,"MBBS, MD (Paediatrics), Fellowship (Neonatology)",Paediatric Medicine,"Narayana Clinic, Jayanagar",28th Dec,,4.0
+1999,Dr. Ganesh B,Associate Consultant,"MBBS, D-ortho (Orthopaedics)",Orthopaedic Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506836.0,4.0
+2523,Dr. Bhavishya Shetty,Consultant,"MBBS, MD (Dermatology), Fellowship (Dermatology Venereology & Leprosy)",Dermatology,"Narayana Clinic, Chandapura | Narayana Clinic, Electronic City | Narayana Clinic, Manipal County | Narayana Clinic, JP Nagar",2nd Jan,8067506836.0,4.0
+101817,Dr. Sweta Gupta,Consultant,"MBBS, DO (Ophthalmology), DNB (Ophthalmology)",Ophthalmology,"Narayana Clinic, HSR Layout",2nd Jan,,4.0
+3428,Dr. Srikamakshi Kothandaraman,Consultant,"MBBS, MS (General Surgery), Fellowship (Head & Neck Surgical Oncology)",Head & Neck Oncology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Sarjapur",2nd Jan,8067506836.0,4.0
+101755,Dr. Bindushree R,Consultant,"MBBS, MD (Dermatology And Cosmetology)",Dermatology,"Narayana Clinic, Manipal County",2nd Jan,,4.0
+101953,Dr. Harish B R,Senior Consultant,"MBBS, MD (Anaesthesiology), Fellowship (Cardiac Anaesthesiology)",Anaesthesiology,"Mazumdar Shaw Medical Centre, Bangalore",2nd Jan,8067506836.0,4.0
+101852,Dr. Angel Sajo George,Consultant,"MBBS, DGO (Obstetrics & Gynaecology), DNB (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Electronic City",1st Jan,,4.0
+2949,Dr. Deepthi Laldayal,Consultant,"MBBS, MD (Pulmonary Medicine), DNB (Pulmonary Medicine)",Pulmonology,"Narayana Clinic, JP Nagar",1st Jan,8068038436.0,4.0
+105047,Dr. Ashitha S R,Consultant,"MBBS, DVD (Dermatology  & Venereology)",Dermatology,"Narayana Clinic, Nagarabhavi",1st Jan,,4.0
+649,Dr. Ravindra Setty B R,Senior Consultant,"MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",1st Jan,8067506836.0,4.0
+101895,Dr. Rakesh B Bilagi,Consultant,"MBBS, MS (Respiratory Medicine)",Pulmonology,"Narayana Clinic, HSR Layout",1st Jan,8067506838.0,4.0
+773,Dr. Minal Kekatpure V,Senior Consultant,"MBBS, MD (Paediatrics), Fellowship (Paediatric Neurology)",Paediatric Neurology,"Mazumdar Shaw Medical Centre, Bangalore",1st Jan,8067506836.0,4.0
+1182,Dr. Rekha Robbie,Senior Consultant,"MBBS, Diploma (Mental Health), MRCP (Psychiatry)",Psychiatry,"Mazumdar Shaw Medical Centre, Bangalore",1st Jan,8067506836.0,4.0
+105018,Dr. Swathi S Pai,Consultant,"MBBS, MS (Obstetrics and Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Nagarabhavi",1st Jan,,4.0
+131,Dr. Prathibha P M,Senior Consultant,"MBBS, MD (Dermatology & Venerelogy)",Dermatology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, HSR Layout",1st Jan,8067506836.0,4.0
+104763,Dr. Madhu S N,Consultant,"MBBS, MS (Urology), MCh (Urology)",Urology,"Narayana Clinic, JP Nagar",1st Jan,,4.0
+101993,Dr. Sneha Pavithran,Consultant,"MBBS, MS (Obstetrics & Gynaecology), Fellowship (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Aarogyam, Prestige Tech Park",31st Dec,,4.0
+101868,Dr. Abhishek R,Consultant,"MBBS, MD (Psychiatry), PDF (Geriatric Psychiatry)",Psychiatry,"Narayana Clinic, Sarjapur",31st Dec,,4.0
+101882,Dr. N Mahesh Kumar,Consultant,"MBBS, DNB (Orthopaedic Surgery), Fellowship (Arthroscopy, Sports Medicine & Cartilage Surgery)",Orthopaedic Surgery,"Narayana Clinic, Harlur Road | Narayana Aarogyam, Prestige Tech Park",31st Dec,,4.0
+101754,Dr. Kalaiyarasan,Consultant,"MBBS, MD (Dermatology & Venerelogy)",Dermatology,"Narayana Clinic, Chandapura",31st Dec,8068617787.0,4.0
+766,Dr. Gundurao Harsh Joshi,Consultant,"MBBS, MD (General Medicine), DM (Cardiology)",Adult Cardiology,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout",31st Dec,8067506836.0,4.0
+61,Dr. Gopal Krishna Dash,Senior Consultant,"MBBS, MD (General Medicine), DM (Neurology), Fellowship (Epilepsy)",Neurology,"Mazumdar Shaw Medical Centre, Bangalore",31st Dec,8067506836.0,4.0
+173,Dr. Rohit Raghunath Ranade,"Senior Consultant, Clinical Lead","MBBS, MS (Obstetrics & Gynaecology), MCh (Gynaecological oncology)",Gynaecologic Oncology; Gynaecology,"Narayana Clinic, HSR Layout | Mazumdar Shaw Medical Centre, Bangalore",31st Dec,8067506836.0,4.0
+798,Dr. Prabhakar Hegde,Consultant,MBBS,General Medicine,"Narayana Clinic, HSR Layout",31st Dec,8067506836.0,4.0
+2356,Dr. Prahalad Elamarthi,Consultant,"MBBS, MD (Radiotherapy), DM (Medical Oncology)",Medical Oncology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City | Narayana Clinic, Sarjapur",31st Dec,8067506836.0,4.0
+1053,Dr. Nandish H K,Senior Consultant,"MBBS, MD (General Medicine), DrNB (Gastroenterology), Fellowship (Advanced Therapeutic Endoscopies)",Medical Gastroenterology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City | Narayana Clinic, JP Nagar",31st Dec,8067506836.0,4.0
+101847,Dr. Suraj Vitthal Raikar,Registrar,"BDS, MDS (Prosothodontics)",Dental,"Narayana Institute of Cardiac Sciences, Bangalore",31st Dec,8067506836.0,4.0
+2362,Dr. Arun B S,Visiting Consultant,"MBBS, MD (General Medicine), DNB (Cardiology), DM (Cardiology)",Adult Cardiology,"Narayana Multispeciality Hospital, HSR Bangalore",31st Dec,8067506836.0,4.0
+120,Dr. Bijay Kumar Mahala,Senior Consultant,"MBBS, MD (General Medicine), DM (Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",31st Dec,8067506836.0,4.0
+100197,Dr. Manjunath M,Associate Consultant,"MBBS, MS (General Surgery), MCh (Plastic Surgery)",Plastic Surgery,"Narayana Clinic, Nagarabhavi",30th Dec,8067506836.0,4.0
+104820,Dr. Vikram S Patil,Consultant,"MBBS, MD (General Medicine), DM (Cardiology), Fellowship (Interventional Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, Jayanagar",30th Dec,8067506836.0,4.0
+2374,Dr. Shruti Jagannath Shetty,Consultant,"MBBS, DGO (Obstetrics & Gynaecology), DNB (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Manipal County",30th Dec,8067506836.0,4.0
+100225,Dr. Mrunalini B R,Associate Consultant,"MBBS, MS (General Surgery), MCh (Plastic Surgery)",Plastic Surgery,"Narayana Clinic, Electronic City",30th Dec,8067506836.0,4.0
+49,Dr. Subramanian Kannan,"Senior Consultant, Director","MBBS, MD (General Medicine), ABTM (AB Transplant Medicine)","Endocrinology, Diabetes & Metabolic Medicine","Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+157,Dr. Pradeep Shetty,Senior Consultant,"MBBS, MD (General Medicine), DM (Cardiology), Fellowship (Interventional Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",30th Dec,8067506836.0,4.0
+100,Dr. Shivaprasad K S,Consultant,"MBBS, MD (General Medicine), DM (Endocrinology & Diabetology)","Endocrinology, Diabetes & Metabolic Medicine","Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",30th Dec,8067506836.0,4.0
+1744,Dr. Akshita Singh,Senior Consultant,"MBBS, DNB (General Surgery), FEBS (Breast Surgery), Fellowship (Breast Oncology)",Breast Oncology & Oncoplastic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Multispeciality Hospital, HSR Bangalore",30th Dec,8067506836.0,4.0
+145,Dr. Komal Prasad,"Senior Consultant, Clinical Lead","MBBS, MS (General Surgery), MCh (Neurosurgery)",Neurosurgery,"Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+80,Dr. Siddaramappa J Patil,Senior Consultant,"MBBS, MD (Paediatrics), DM (Medical Genetics)",Clinical Genetics,"Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+1607,Dr. Ophelia Bernadette Mirza,Visiting Consultant,"MBBS, DLO (E.N.T), DNB (E.N.T)",E.N.T,"Narayana Clinic, Jayanagar",30th Dec,8067506836.0,4.0
+104950,Dr. Manidipa Majumdar,Consultant,"MBBS, MD(Internal Medicine), MRCP (Internal Medicine), DM Cardiology",Adult Cardiology,"Narayana Clinic, Kanakapura Road | Narayana Hospital - Banashankari, Bangalore | Narayana Clinic, Nagarabhavi | Narayana Clinic, JP Nagar",30th Dec,8068038436.0,4.0
+1184,Dr. Ashwinikumar Kudari,"Senior Consultant, Clinical Lead, Director","MBBS, MS (General Surgery), MCh (Surgical Gastroenterology), Fellowship (Advanced Obesity Surgery), Fellowship (Pancreatico Biliary Surgery)",Gastrointestinal Oncology; Surgical Gastroenterology,"Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+302,Dr. Vinay Chandrashekar,Senior Consultant,"MBBS, MS (General Surgery), MCh (Paediatric Surgery)",Paediatric Surgery,"Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+3544,Dr. Soumya M S,Senior Consultant,"MBBS, MS (E.N.T), Fellowship (Allergy and Rhinology)",E.N.T,"Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+185,Dr. Thimappa Hegde,"Senior Consultant, Director","MBBS, MCh (Neurosurgery)",Neurosurgery,"Narayana Clinic, HSR Layout | Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+1889,Dr. Vivek Jacob Philip,Senior Consultant,"MBBS, MD (General Medicine), DrNB (Neurology)",Neurology,"Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+101996,Dr. Naveen B S,Consultant,"BDS, MDS (Oral & Maxillo Facial Surgery), Fellowship (Head & Neck Surgical Oncology)",Head & Neck Oncology,"Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+104799,Dr. Priyashree R,Consultant,"MBBS, MD (Internal Medicine), DNB, DM (Nephrology)",DM (Nephrology),"Narayana Clinic, JP Nagar | Narayana Hospital - Banashankari, Bangalore",30th Dec,8068038436.0,4.0
+105042,Dr. Harshavardhana K N,Consultant,"MBBS, DNB (General Medicine/Internal Medicine)",,"Narayana Hospital - Banashankari, Bangalore",30th Dec,8068038436.0,4.0
+3388,Dr. Shraddha Kedlaya K,Consultant,"MBBS, DNB (General Medicine), MD (Neurology)",Neurology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Electronic City | Narayana Clinic, Manipal County",30th Dec,,4.0
+2202,Dr. Vinu Raj,Consultant,"MBBS, MRCS (Trauma &  Orthopaedics), FRCS (Trauma &  Orthopaedics), Fellowship (Spine Surgery)",Spine Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City | Narayana Clinic, HSR Layout",30th Dec,8067506836.0,4.0
+2679,Dr. Shekar M,Visiting Consultant,"MBBS, D-ortho (Orthopaedics), DNB (Orthopaedics), Fellowship (Foot & Ankle Arthritis)",Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+134,Dr. Anuradha Rao,"Senior Consultant, Clinical Lead - Dermatology and Cosmetology","MBBS, DNB (Dermatology & Venerelogy)",Dermatology,"Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+2561,Dr. Sathya Vamsi Krishna,Consultant,"MBBS, MS (Orthopaedics), Fellowship (Hand & Reconstructive surgery)",Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore",30th Dec,8067506836.0,4.0
+2032,Dr. Mohanty Sweta Harish,Consultant,"MBBS, MD (Paediatrics), Fellowship (Paediatric Cardiology)",Paediatric Cardiology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",30th Dec,8067506836.0,4.0
+2798,Dr. K S Kushalappa,Consultant,"MBBS, D-ortho (Sports Medicine), MS (Orthopaedics), Fellowship (Shoulder Orthoscopic & Sport Medicine), Fellowship (Knee Orthoscopic Injuries)",Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, HSR Layout",30th Dec,8067506836.0,4.0
+101719,Dr. Swati Sachin Jadhav,Consultant,"MBBS, MD (General Medicine), DM (Endocrinology)","Endocrinology, Diabetes & Metabolic Medicine","Narayana Clinic, Kanakapura Road | Narayana Clinic, JP Nagar",30th Dec,,4.0
+101907,Dr. Sanjeev Kumar V S,Consultant,"MBBS, DNB (E.N.T), MS (E.N.T)",E.N.T,"Narayana Clinic, Sarjapur",29th Dec,,4.0
+334,Dr. Arti Priya R,Consultant,"MBBS, DNB (Dermatology & Venerelogy), Fellowship (Dermatology & Venerelogy)",Dermatology,"Narayana Clinic, Electronic City",29th Dec,8067506836.0,4.0
+384,Dr. Babu Reddy T S,Consultant,"MBBS, MD (General Medicine), DrNB (Cardiology)",Adult Cardiology,"Narayana Multispeciality Hospital, HSR Bangalore",29th Dec,8067506836.0,4.0
+101893,Dr. Vivek K U,Consultant,"MBBS, MD (Pulmonary Medicine)",Pulmonology,"Narayana Clinic, Kanakapura Road",29th Dec,,4.0
+101783,Dr. Akash J,Junior Consultant,"MBBS, MD (General Medicine), DM (Neurology), Fellowship (Interventional Neurology)",Interventional Neurology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Electronic City",29th Dec,8067506836.0,4.0
+2176,Dr. Rahul Rao,Consultant,"MBBS, PGDCC (Cardiology), DrNB (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery,"Narayana Clinic, Jayanagar",29th Dec,8067506836.0,4.0
+3320,Dr. Sai Thanmaya Sugali,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Aarogyam, Prestige Tech Park",29th Dec,,4.0
+1314,Dr. Sanjay Y,Visiting Consultant,"MBBS, MD (Psychiatry)",Psychiatry,"Narayana Multispeciality Hospital, HSR Bangalore",29th Dec,8067506836.0,4.0
+101861,Dr. Samarth R Shetty,Consultant,"BDS, MDS (Oral & Maxillofacial Surgery), FFDRCS (Cranio Maxillo facial Surgery), Fellowship (Cranio Maxillo facial Surgery)",Cranio-Maxillo Facial Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",29th Dec,8067506836.0,4.0
+2035,Dr. Gayathri Meganathan,Visiting Consultant,"MBBS, MD (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Electronic City",29th Dec,8067506836.0,4.0
+104979,Dr. Sandhya Patil,Consultant,"MBBS, DLO, DNB- ENT",E.N.T,"Narayana Hospital - Banashankari, Bangalore",29th Dec,8068038436.0,4.0
+105079,Dr. Anjali Matani,Consultant,"MBBS, MD - Internal Medicine, DM - Clinical Hematology,  Fellowship â Clinical Hematology & Bone Marrow Transplantation",,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Hospital - Banashankari, Bangalore",29th Dec,,4.0
+104824,Dr. Naveen Manohar,Consultant,"MBBS, MD (Dermatology Venereology & Leprosy)",Dermatology,"Narayana Clinic, Chandapura",29th Dec,,4.0
+158,Dr. Thomas Issac,Consultant,"MBBS, MS (Orthopaedics)",Orthopaedic Surgery,"Narayana Clinic, Sarjapur",28th Dec,8067506836.0,4.0
+1909,Dr. Aditi Singhvi,"Consultant, Clinical Lead - Adult Heart Failure and Transplant, Heart Failure & Transplantation Medicine","MBBS, MD (General Medicine), Fellowship (Cardiology), Fellowship (Advanced Heart Failure Transplant Cardiology)",Heart Failure & Transplantation Medicine,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, HSR Layout",29th Dec,8067506836.0,4.0
+133,Dr. Saurabh Bhargava,"Senior Consultant, Director - Renal Sciences, Senior Medical Superintendent, Urology","MBBS, MD (Urology), MRCS (Urology), FRCS (Urology)",Urology; Uro Oncology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",29th Dec,8067506836.0,4.0
+2503,Dr. Sandhya P,"Senior Consultant, Clinical Lead","MBBS, MD (General Medicine), PDF (Clinical Immunology & Rheumatology)",Clinical Immunology & Rheumatology,"Mazumdar Shaw Medical Centre, Bangalore",29th Dec,8067506836.0,4.0
+701,Dr. Tarishi Nemani,Consultant,"MBBS, MD (Paediatrics), Fellowship (Paediatric Neurology)",Paediatric Neurology,"Mazumdar Shaw Medical Centre, Bangalore",29th Dec,8067506836.0,4.0
+130,Dr. Shalini Rajesh,Senior Consultant,"MBBS, DNB (General Medicine)",Diabetology,"Narayana Institute of Cardiac Sciences, Bangalore",29th Dec,8067506836.0,4.0
+56,Dr. Nidhi Tandon,"Senior Consultant, Clinical Lead","MBBS, MD (General Medicine), DM (Medical Oncology), Certificate (Clinical & Transiational Science)",Medical Oncology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, HSR Layout",29th Dec,8067506836.0,4.0
+365,Dr. Suresh P V,Senior Consultant,"MBBS, MD (General Medicine), DM (Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, Jayanagar",29th Dec,8067506836.0,4.0
+105040,Dr. SANDHYA N G,,,,"Narayana Institute of Cardiac Sciences, Bangalore",29th Dec,,4.0
+2150,Dr. Ria Sabrene Fernandes,Consultant,"MBBS, DNB (Rehabilitation & Physical Medicine), MD (Physical Medicine & Rehabilitation)",Physical Medicine & Rehabilitation,"Mazumdar Shaw Medical Centre, Bangalore",29th Dec,8067506836.0,4.0
+82,Dr. Ranganatha R,"Senior Consultant, Clinical Lead - General Medicine & Pulmonology","MBBS, DTCD (Tuberculosis & Chest Diseases), DNB (Respiratory Medicine)",Pulmonology,"Mazumdar Shaw Medical Centre, Bangalore",29th Dec,8067506836.0,4.0
+101988,Dr. Aishwarya John,Associate Consultant,"MBBS, MD (Psychiatry)",Psychiatry,"Narayana Clinic, Chandapura | Narayana Clinic, Electronic City | Narayana Clinic, Manipal County",29th Dec,8067506836.0,4.0
+1189,Dr. Rajesh S,Senior Consultant,"MBBS, MS (General Surgery), MRCS (Endovascular Surgery), FVES (Endovascular Surgery)",Vascular & Endovascular Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Manipal County",29th Dec,8067506836.0,4.0
+464,Dr. Manjunath K P,Visiting Consultant,"MBBS, MD (Orthopaedics), DNB (Paediatrics)",Paediatric Medicine,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506836.0,4.0
+1948,Dr. Roopa K G,Consultant,"MBBS, MD (General Medicine), DrNB (Neurology)",Neurology,"Narayana Multispeciality Hospital, HSR Bangalore",29th Dec,8067506838.0,4.0
+1977,Dr. Akshay Vijay Kulkarni,Consultant,"MBBS, MS (General Surgery), MCh (Neurosurgery), Fellowship (Functional Neurosurgery)",Neurosurgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",29th Dec,8067506836.0,4.0
+1181,Dr. Diwakar Goutham N,"Senior Consultant, Clinical Lead","MBBS, MRCP (Psychiatry), CCST (Neuro Psychaitry)",Psychiatry,"Narayana Clinic, Electronic City | Mazumdar Shaw Medical Centre, Bangalore",29th Dec,8067506836.0,4.0
+2169,Dr. Logeshwari J,Junior Consultant,"MBBS, MD (Dermatology & Venerelogy)",Dermatology,"Mazumdar Shaw Medical Centre, Bangalore",29th Dec,8067506836.0,4.0
+108,Dr. Sanjay Mehrotra,"Senior Consultant, Director - Cath Lab Services","MBBS, MD (General Medicine), DM (Cardiology)",Adult Cardiology,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, HSR Layout",29th Dec,8067506836.0,4.0
+645,Dr. Abhinav Malhotra,Visiting Consultant,"MBBS, MD (Paediatrics)",Paediatric Medicine,"Narayana Multispeciality Hospital, HSR Bangalore",29th Dec,8067506836.0,4.0
+1454,Dr. Ravikiran Mahalank,Consultant,"MBBS, MD (Dermatology & Venerelogy)",Dermatology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",29th Dec,8067506836.0,4.0
+1622,Dr. Shiva Prasad C,Senior Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Institute of Cardiac Sciences, Bangalore",29th Dec,8067506836.0,4.0
+105122,Dr. Richa Pal,Consultant â Obstetrics & Gynaecology (Laparoscopic Surgery),MBBS; DGO; DNB â Obstetrics & Gynaecology; FMAS; FRM; FICG; FSCRM. Advanced training: Gynaecological Laparoscopy and Retroperitoneal Dissection,MBBS; DGO; DNB â Obstetrics & Gynaecology; FMAS; FRM; FICG; FSCRM. Advanced training: Gynaecological Laparoscopy and Retroperitoneal Dissection,"Narayana Hospital - Banashankari, Bangalore",29th Dec,,4.0
+101777,Dr. Himali Shah,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Clinic, Sarjapur",29th Dec,,4.0
+2050,Dr. Rakesh K R,Senior Consultant,"MBBS, MS (General Surgery), MCh (Plastic Surgery)",Plastic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, JP Nagar",29th Dec,8067506836.0,4.0
+101948,Dr. Sowmya S,Visiting Consultant,"MBBS, MD (Psychiatry)",Psychiatry,"Narayana Multispeciality Hospital, HSR Bangalore",29th Dec,,4.0
+105098,Dr. Inchara K M,Consultant,"MBBS, DNB (General Medicine), MD (General Medicine), Certificate (Diabetology)",General Medicine,"Narayana Clinic - Banashankari, Bangalore",29th Dec,,4.0
+101824,Dr. K Satish Kumar,Consultant,"MBBS, MS (E.N.T)",E.N.T,"Narayana Clinic, Electronic City",28th Dec,8068617787.0,4.0
+999,Dr. Radhika Udupa,Consultant,"MBBS, MD (Paediatrics)",Paediatric Medicine,"Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+104821,Dr. Abhishek G P,Consultant,"MBBS, MD (General Medicine), DNB (General Medicine), DM (Clinical Immunology & Rheumatology)",Clinical Immunology & Rheumatology,"Narayana Clinic, HSR Layout | Narayana Clinic, Harlur Road",28th Dec,,4.0
+2815,Dr. Aditi Rao,Consultant,"MBBS, MD (General Medicine), DM (Gastroenterology)",Medical Gastroenterology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+84,Dr. Santosh K M,Associate Consultant,"MBBS, MD (General Medicine)",Family Medicine,"Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+149,Dr. Rekha Pradeep,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Clinic, Sarjapur",28th Dec,8067506836.0,4.0
+3115,Dr. Dasarapu Lohith,Associate Consultant,"MBBS, MS (General Surgery), DrNB (Urology)",Urology,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+105023,Dr. Nirantha S P,Consultant,"MBBS, DNB (Respiratory Medicine), MD (Respiratory Medicine)",Pulmonology,"Narayana Clinic, Nagarabhavi",28th Dec,,4.0
+105017,Dr. Niharika R,Consultant,"MBBS, MS (OTO RHINO LARYNGOLOGY)",E.N.T,"Narayana Clinic, Nagarabhavi",28th Dec,,4.0
+105044,Dr. Varun Kumar K L,Consultant,"MBBS, MS (General Surgery)",General Surgery,"Narayana Clinic, Nagarabhavi",28th Dec,,4.0
+161,Dr. Reshma Afroz,Consultant,"MBBS, DCH (Paediatric)",Paediatric Medicine,"Narayana Clinic, Manipal County",28th Dec,8067506836.0,4.0
+101908,Dr. Akshay B K,Consultant,"MBBS, MS (E.N.T)",E.N.T,"Narayana Clinic, Manipal County",28th Dec,,4.0
+101963,Dr. Rashmi Reddy,Consultant,"MBBS, MS (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Electronic City",28th Dec,,4.0
+186,Dr. Vijay Pillai,Senior Consultant,"MBBS, BDS, MDS (Cranio maxillo facial Surgery), Fellowship (Head & Neck Surgical Oncology)",Head & Neck Oncology,"Narayana Clinic, Electronic City | Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+101899,Dr. S A Meghana,Consultant,"MBBS, MD (Respiratory Medicine)",Pulmonology,"Narayana Clinic, Harlur Road | Narayana Clinic, Sarjapur",28th Dec,,4.0
+101974,Dr. Kiran Shankar,Consultant,"MBBS, MS (Orthopaedics)",Orthopaedic Surgery,"Narayana Clinic, JP Nagar",28th Dec,,4.0
+105095,Dr. Srushty S,Consultant,"MBBS, MD (Paediatrics)",Paediatric Medicine,"Narayana Clinic, Nagarabhavi",28th Dec,,4.0
+2048,Dr. Purushotam Lal R,Senior Consultant,"MBBS, D-ortho (Orthopaedics), DNB (Orthopaedics)",Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+101891,Dr. Sagar C,Consultant,"MBBS, DTCD (Tuberculosis & Chest Diseases), DNB (Respiratory Medicine)",Pulmonology,"Narayana Multispeciality Hospital, HSR Bangalore | Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+94,Dr. Suhel Hasan,Senior Consultant,"MBBS, DLO (E.N.T), MS (E.N.T)",E.N.T,"Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+101836,Dr. Shahafas Ali Kongath,Consultant,"MBBS, MD (Psychiatry)",Psychiatry,"Narayana Clinic, Chandapura | Narayana Clinic, Electronic City | Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout",28th Dec,,4.0
+101854,Dr. Impashree C M,Consultant,"MBBS, MS (Obstetics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Kanakapura Road",28th Dec,,4.0
+104775,Dr. Neethu N Reddy,Junior Consultant,"MBBS, MD (Paediatrics)",Paediatric Medicine,"Narayana Clinic, Harlur Road",28th Dec,,4.0
+104857,Dr. Abida Tabassum,Consultant,"MBBS, DGO (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, JP Nagar",28th Dec,,4.0
+104861,Dr. Satish K,Consultant,"MBBS, DCH (Paediatrics)",Paediatric Medicine,"Narayana Aarogyam, Prestige Tech Park",28th Dec,,4.0
+105046,Dr. Geethashree H C,Consultant,"MBBS, MS (Obstetics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Nagarabhavi",28th Dec,,4.0
+2084,Dr. Limesh M,Consultant,"MBBS, MD (General Medicine), DrNB (Nephrology), Fellowship (Nephrology)",Nephrology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Jayanagar | Narayana Clinic, JP Nagar",28th Dec,8067506836.0,4.0
+2066,Dr. Jyoti S Narayankar,Visiting Consultant,"MBBS, DGO (Obstetrics & Gynaecology), DNB (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Sarjapur",28th Dec,8067506836.0,4.0
+101833,Dr. Shrinath G D,Associate Consultant,"MBBS, MS (General Surgery), MCh (Surgical Gastroenterology)",Surgical Gastroenterology,"Narayana Clinic, Electronic City | Narayana Clinic, Sarjapur | Narayana Clinic, Manipal County | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+52,Dr. Sharat Damodar,"Senior Consultant, Clinical Lead, Director-Adult Haemato Onclology & BMT, Clinical Director, Chairman Oncology Collegium, Adult Haemato-Oncology & BMT","MBBS, DNB (General Medicine), MD (General Medicine), DM (Clinical Haematology)",Adult Haemato-Oncology & BMT; Haematology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+40,Dr. Sujith M S,Consultant,"MBBS, DNB (General Medicine)",General Medicine,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506836.0,4.0
+162,Dr. Sumedha Gandotra,Consultant,"MBBS, DNB (Paediatrics)",Paediatric Medicine,"Narayana Clinic, Harlur Road | Narayana Clinic, Sarjapur",28th Dec,8067506836.0,4.0
+101818,Dr. Puneeth K Pai,Associate Consultant,"MBBS, MS (Orthopaedics), DNB (Orthopaedics), Fellowship (Paediatric Orthopaedics)",Paediatric Orthopaedics; Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City | Narayana Clinic, Sarjapur | Narayana Clinic, HSR Layout | Narayana Clinic, JP Nagar",28th Dec,8067506836.0,4.0
+104977,Dr. Maulik B Shah,Associate Consultant,,Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,,4.0
+390,Dr. Farzana Mehboobunnissa,Visiting Consultant,"MBBS, MD (Dermatology), DNB (Dermatology & Venerelogy)",Dermatology,"Narayana Clinic, Jayanagar | Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506836.0,4.0
+68,Dr. Anuradha B S,Senior Consultant,"MBBS, DNB (Obstetrics & Gynaecology), MD (Obstetrics & Gynaecology), Fellowship (Reproductive Medicine)",Gynaecology; Obstetrics & Gynaecology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+105103,Dr. Ananya N Bharadwaj,Junior Consultant,"MBBS, MD in General Medicine",General Medicine,"Narayana Hospital - Banashankari, Bangalore",28th Dec,,4.0
+541,Dr. Sushruth I Shetty,Consultant,"MBBS, MS (General Surgery), MCh (Surgical Gastroenterology), Fellowship (Robotic Surgery)",Gastrointestinal Oncology; Surgical Gastroenterology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, JP Nagar",28th Dec,8067506836.0,4.0
+1867,Dr. Uttara Aiyer Kohli,Senior Consultant,"MBBS, MS (Obstetrics & Gynaecology), DNB (Obstetrics & Gynaecology)",Obstetrics & Gynaecology; Gynaecology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+101848,Ms. Hema Sampath,Visiting Consultant,"BSC (Psychology), MSc (Psychology)",Clinical Psychology,"Narayana Clinic, HSR Layout",28th Dec,,4.0
+183,Dr. Sathyanarayana L D,Senior Consultant,"MBBS, MS (General Surgery), MCh (Neurosurgery)",Neurosurgery,"Narayana Multispeciality Hospital, HSR Bangalore | Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+1981,Dr. Shruthi Dhevi R S,Consultant,"MBBS, MS (Obstetrics & Gynaecology), Fellowship (Obstetrics & Gynaecology)",Gynaecologic Oncology; Gynaecology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Electronic City | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+2880,Dr. Joyce Rufeena Jesudass,Visiting Consultant,"MBBS, MS (General Surgery), MCh (Plastic & Reconstructive Surgery)",Plastic Surgery,"Narayana Clinic, HSR Layout | Narayana Clinic, Electronic City",28th Dec,8067506838.0,4.0
+3004,Dr. Akshay Nayak,Associate Consultant,"MBBS, DNB (Orthopaedics), MS (Orthopaedics), Fellowship (Robotic Surgery)",Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Sarjapur | Narayana Clinic, Manipal County | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+90,Dr. Sahana Shankar,Consultant,"MBBS, MD (Paediatrics), MRCPCH (Paediatric Gastroentrology , Hepatology & Clinical Nutrition)",Paediatric Gastroenterology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, JP Nagar",28th Dec,8067506836.0,4.0
+796,Dr. Neelima S,Consultant,DNB (E.N.T),E.N.T,"Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+2960,Dr. Nikhil Bondade,Consultant,"MBBS, MD (General Medicine), DM (Gastroenterology)",Medical Gastroenterology,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8068617787.0,4.0
+105041,Dr. Sangamesh S Kumasagi,Consultant,"MBBS, MS (General Surgery), DNB (General Surgery), FMIS (General Surgery)",General Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,,4.0
+659,Dr. Kapil Kumawat,"Senior Consultant, Clinical Lead - Cardiac EP Program","MBBS, MD (General Medicine), DM (Cardiology), Fellowship (Electrophysiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+671,Dr. Kiran R,Senior Consultant,"MBBS, MD (General Medicine), DM (Gastroenterology)",Medical Gastroenterology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+129,Dr. Prashanth M Kulkarni,Senior Consultant,"MBBS, MS (General Surgery), DrNB (Urology), Fellowship (Robotic Surgery)",Urology; Uro Oncology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Kanakapura Road",28th Dec,8067506836.0,4.0
+202,Dr. Mehta Hasit Rudreshkumar,Senior Consultant,"MBBS, MS (General Surgery), DrNB (Genito Urinary Surgery)",Urology; Uro Oncology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+101873,Dr. Mohammad Sunon Shah,Consultant,"MBBS, DNB (Family Medicine)",Family Medicine,"Narayana Clinic, HSR Layout",28th Dec,,4.0
+101770,Dr. Ashwini A Sagar,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Clinic, Chandapura",28th Dec,8068617787.0,4.0
+92,Dr. Aruna Bhat,Senior Consultant,"MBBS, DCH (Paediatrics), MRCPCH (Paediatrics)",Paediatric Clinical Immunology & Rheumatology,"Narayana Clinic, Chandapura | Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+128,Dr. Nidhin Mohan,Senior Consultant,"MBBS, MD (General Medicine), Fellowship (Geriatric Medicine)",General Medicine,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+216,Dr. Shilpa Prabhu,Senior Consultant,"MBBS, MD (Pathology), DrNB (Clinical Haematology)",Adult Haemato-Oncology & BMT,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+669,Dr. Ramakrishnakumar S,Consultant,"MBBS, MD (General Medicine), DM (Cardiology), Fellowship (Electrophysiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Electronic City | Narayana Clinic, Hosur | Narayana Clinic, Manipal County",28th Dec,8067506836.0,4.0
+101713,Dr. Saurabha Kumar,"Senior Consultant, Clinical Lead","MBBS, MD (Radiation Oncology)",Radiation Oncology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+76,Dr. Anilkumar Sapare,"Senior Consultant, Clinical Lead - Paediatric Medicine","MBBS, DCH (Paediatrics), DNB (Paediatrics), MRCPCH (Paediatrics & Child Health), CCT (Paediatrics)",Paediatric Pulmonology; Paediatric Medicine,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+51,Dr. Ranjith J,Senior Consultant,"MBBS, MD (General Medicine)",General Medicine,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506836.0,4.0
+104978,Dr. G C CHIDANANDA,Consultant,"MBBS,MD(General Medicine), DM Cardiology",Adult Cardiology,"Narayana Hospital - Banashankari, Bangalore",28th Dec,8068038436.0,4.0
+1186,Dr. Ravichandra M R K,"Senior Consultant, Clinical Lead - Sleep Medicine","MBBS, DNB (General Medicine)",General Medicine,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+105097,Dr. Nagalakshmi Krishna,Consultant,"MBBS, MD (General Medicine), Fellowship (Diabetology)",General Medicine,"Narayana Clinic, Sarjapur",28th Dec,,4.0
+1644,Dr. Sandhya Suvarna,Consultant,"MBBS, DDVL (Dermatology, Venereology& Leprosy)",Dermatology,"Narayana Clinic, HSR Layout",28th Dec,8951974144.0,4.0
+101862,Dr. Vepamaninti Sreenivas,Senior Consultant,"MBBS, MS (E.N.T)",E.N.T,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+107,Dr. Sathya Narayana D,Consultant,"MBBS, MD (General Medicine), DrNB (Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+2650,Dr. Balaji M S,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+2055,Dr. Uday Shankar C S,Associate Consultant,"MBBS, D-ortho (Orthopaedics), DNB (Orthopaedics), Fellowship (Arthroscopy, Sports Medicine & Cartilage Surgery)",Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Kanakapura Road | Narayana Clinic, Electronic City | Narayana Clinic, Manipal County",28th Dec,8067506836.0,4.0
+2501,Dr. Shashiraj Subramanya H S,"Senior Consultant, Clinical Lead - Paediatric Heart Transplant, Paediatric Cardiology","MBBS, MD (Paediatrics), Fellowship (Paediatric Cardiology), Fellowship (Paediatric Critical Care Medicine), Fellowship (Paediatrics)",Paediatric Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+3242,Dr. Suma Uday,Senior Consultant,"MBBS, MRCPCH (Paediatrics & Child Health), FRCPCH (Paediatrics and Child Health), PHD (Doctor of Philosophy), MSc (Child Health)",Paediatric Endocrinology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, JP Nagar",28th Dec,8067506836.0,4.0
+105076,Dr. Jayant Mulchandani,Consultant,"MS (General Surgery), Fellowship (Minimal Invasive Surgery), Fellowship (Hepato Pancreatico - Billary Surgery & Colorectal Surgery), Fellowship (Robotic Surgery)",Surgical Gastroenterology,"Narayana Hospital - Banashankari, Bangalore | Narayana Clinic, Jayanagar | Narayana Clinic, JP Nagar",28th Dec,,4.0
+78,Dr. Hiremath Sagar,Senior Consultant,"MBBS, MD (Paediatrics), Fellowship (Paediatric Intensive Care)",Paediatric Medicine,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Harlur Road",28th Dec,8067506836.0,4.0
+2064,Dr. Ravi D R,Senior Consultant,"MBBS, MS (General Surgery), MCh (Plastic Surgery)",Plastic Surgery,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+101744,Dr. Harish B V,Consultant,"MBBS, MD (General Medicine), DM (Clinical Immunology & Rheumatology)",Clinical Immunology & Rheumatology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+104860,Dr. Subhalekshmi D,Consultant,"MBBS, DNB (Pulmonary Medicine), MD (Respiratory Medicine)",Pulmonology,"Narayana Clinic, Chandapura | Narayana Clinic, Electronic City | Narayana Clinic, Manipal County | Narayana Clinic, HSR Layout",28th Dec,,4.0
+105072,Dr. Nikhita Vadvadgi,Consultant,Fellowship (Minimal Invasive Surgery),Obstetrics & Gynaecology,"Narayana Hospital - Banashankari, Bangalore | Narayana Clinic - Banashankari, Bangalore",28th Dec,,4.0
+692,Dr. Hemanth Kumar M,Senior Consultant,"MBBS, DTCD (Tuberculosis & Chest Diseases)",Pulmonology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+1117,Dr. Prashant Tejwani,Senior Consultant,"MBBS, MS (Orthopaedics)",Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+1898,Dr. Vijay H S,Consultant,"MBBS, MS (General Surgery), DrNB (Surgical Gastroenterology)",Surgical Gastroenterology,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506836.0,4.0
+2783,Dr. Deepu K Hebbar,Consultant,"MBBS, MS (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Jayanagar",28th Dec,8067506838.0,4.0
+2903,Dr. Kona Shivani,Consultant,"MBBS, MS (E.N.T)",E.N.T,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Harlur Road",28th Dec,8067506838.0,4.0
+105062,Dr.PaulSalins Dr.Samarth Dr.Prashanth,,,,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,,4.0
+181,Dr. Sunil Bhat,"Senior Consultant, Clinical Lead, Director-Paed Haemato Oncology & BMT, Vice Chairman Oncology Collegium, Paediatric Oncology, Haemato-Oncology & BMT","MBBS, MD (Paediatrics), Fellowship (Paediatric Haematology Oncology), Fellowship (Bone Marrow Transplant), Fellowship (Paediatric Oncology)","Paediatric Oncology,Haemato-Oncology & BMT","Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+2828,Dr. Pradeep Nadagoudra,Associate Consultant,"MBBS, MS (General Surgery), MCh (Neurosurgery)",Neurosurgery,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+101721,Dr. Varun Mahabaleshwar,Consultant,"MBBS, MS (General Surgery), Fellowship (Liver Transplant and HBP Surgery), Fellowship (Liver Transplantation & Regenerative Medicine), PDCC (Hospital Management)",Liver Transplantation and Hepatobiliary Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Manipal County | Narayana Clinic, Harlur Road | Narayana Clinic, JP Nagar",28th Dec,,4.0
+101826,Dr. Mangala Sharma,Consultant,"MBBS, MS (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Sarjapur | Narayana Clinic, Harlur Road",28th Dec,,4.0
+104943,Dr. Anusha Sharma P S,Consultant,"MBBS, DNB General Medicine",General Medicine,"Narayana Hospital - Banashankari, Bangalore",28th Dec,8068038436.0,4.0
+767,Dr. Sharath Kumar J G,Visiting Consultant,"MBBS, MS (General Surgery), Fellowship (Laproscopy)",Surgical Gastroenterology,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+101991,Dr. Udata Pranavi,Consultant,"MBBS, MD (Family Medicine)",Family Medicine,"Narayana Clinic, Harlur Road",28th Dec,,4.0
+105085,Dr. Namith Rangaswamy,Associate Consultant,"MBBS, MS (Orthopaedics), DNB (Orthopaedics), MRCS, Diploma SICOT, Fellowship in spine Surgery","MS (Orthopaedics), DNB (Orthopaedics)","Mazumdar Shaw Medical Centre, Bangalore",28th Dec,,4.0
+105054,Dr. Pramod NK,Junior Consultant,MS (Orthopaedic Surgery),Orthopaedic Surgery,"Narayana Clinic, Nagarabhavi | Narayana Hospital - Banashankari, Bangalore",28th Dec,8068038436.0,4.0
+105096,Dr. Shiva Manohar Dutta,,,,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,,4.0
+105048,Vikramadithyan V,,,,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,,4.0
+180,Dr. Shobha B,Consultant,"MBBS, MD (Paediatrics), Fellowship (Paediatric Haematology Oncology)","Paediatric Oncology,Haemato-Oncology & BMT","Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+1367,Dr. Mehrin Shamim,Consultant,"MBBS, MS (E.N.T), Fellowship (Otology)",E.N.T,"Narayana Clinic, JP Nagar | Narayana Clinic, Jayanagar",28th Dec,8067506836.0,4.0
+1818,Dr. Gouri Sankar Rudrapal,Consultant,"MBBS, MS (Obstetrics & Gynaecology), Fellowship (Fetal Medicine)",Perinatology & Foetal Intervention,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+2160,Dr. Naveen V,Associate Consultant,"MBBS, MS (Orthopaedics), Fellowship (Spine Surgery)",Orthopaedic Surgery; Spine Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Electronic City | Narayana Clinic, Harlur Road",28th Dec,8067506836.0,4.0
+101774,Dr. Sahana G,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Clinic, Jayanagar | Narayana Clinic, JP Nagar",28th Dec,,4.0
+101927,Dr. Shravan Kanaparthi,Consultant,"MBBS, DNB (Peadiatric), MD (Peadiatric), DrNB (Peadiatric cardiology), Fellowship (Neonatal Cardiac Intensive Care)",Neonatology; Paediatric Critical Care Medicine,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+101952,Dr. Antony Judy M,Consultant,"MBBS, MD (Physical Medicine & Rehabilitation)",Physical Medicine & Rehabilitation,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+115,Dr. Bagirath Raghuraman,"Senior Consultant, Director - Heart Transplant Program","MBBS, MD (General Medicine), DM (Cardiology), Fellowship (Interventional Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+962,Dr. Chethan B Bhandary,Consultant,"MBBS, PGDMLE (Medical Law and Ethics)",General Medicine,"Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+2097,Dr. Ganesh Srinivasa Prasad P,Consultant,"MBBS, DNB (General Medicine), DrNB (Nephrology)",Nephrology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Electronic City | Narayana Clinic, Hosur | Narayana Clinic, Manipal County | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+2550,Dr. Kavya J,Consultant,"MBBS, DNB (Family Medicine)",Family Medicine,"Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+3287,Dr. Usha Humbi,Consultant,"MBBS, MD (General Medicine), DM (Neurology), Fellowship (Epilepsy)",Neurology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City | Narayana Clinic, Sarjapur | Narayana Clinic, Harlur Road",28th Dec,,4.0
+101835,Dr. Abhilasha Somashekhar,Consultant,"MBBS, MS (E.N.T), Fellowship (Paediatric E.N.T)",E.N.T,"Narayana Clinic, Electronic City",28th Dec,,4.0
+69,Dr. Kiranmayi S,Consultant,"MBBS, MD (Obstetrics & Gynaecology)",Obstetrics & Gynaecology; Gynaecology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+86,Dr. Akhila Vasanth Hassan,Senior Consultant,"MBBS, DCH (Paediatrics), MRCPCH (Paediatrics & Child Health)",Paediatric Nephrology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+172,Dr. Chandrasekar J,Consultant,"MBBS, MS (General Surgery), FRCS (General Surgery), MCh (Surgical Gastroenterology)",Surgical Gastroenterology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+174,Dr. Saurabh Rai,Senior Consultant,"MBBS, FRCS (General Surgery), FRCS (General Surgery), FRCS (General Surgery), FRCS (General Surgery), MS (General Surgery)",Vascular & Endovascular Surgery,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+189,Dr. Sanjay Rao,"Senior Consultant, Clinical Lead - Paediatric Surgery","MBBS, MS (General Surgery), DNB (Paediatric Surgery), MCh (Paediatric Surgery), FNB (General Surgery)",Paediatric Surgery,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+2757,Dr. Rakshita Bhutale,Consultant,"MBBS, DGO (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506838.0,4.0
+101919,Dr. Chandrashekar,Consultant,"MBBS, MD (Paediatrics)",Paediatric Medicine,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506836.0,4.0
+104846,Dr. Manoj Kumar A S,Consultant,"MBBS, DNB (Family Medicine), MD (General Medicine)",General Medicine,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,,4.0
+153,Dr. Kannan J.,Senior Consultant,"MBBS, MD (General Medicine), DM (Cardiology), Fellowship (Interventional Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+2049,Dr. Vikas Ellur,Senior Consultant,"MBBS, MS (Orthopaedics), Fellowship (Paediatric Orthopaedics)",Paediatric Orthopaedics,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+3411,Dr. Sumana B,Associate Consultant,"MBBS, MD (General Medicine), DrNB (Clinical Immunology & Rheumatology)",Clinical Immunology & Rheumatology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, JP Nagar",28th Dec,8067506836.0,4.0
+101892,Dr. Ishan Ashok Capoor,Consultant,"MBBS, MD (Respiratory Medicine)",Pulmonology,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+71,Dr. Sapna Raina,"Senior Consultant, Clinical Lead","MBBS, MD (Obstetrics & Gynaecology)",Gynaecology; Obstetrics & Gynaecology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+575,Dr. Amarnath Reddy,Senior Consultant,"MBBS, MS (Orthopaedics), FNB (Spine Surgery), FRCS (Orthopaedics)",Orthopaedic Surgery,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Electronic City | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+1638,Dr. Pravin Thomas,Consultant,"MBBS, Diploma (Clinical Neurology), MD (General Medicine), DrNB (Neurology), Fellowship (Headache)",Neurology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+2915,Dr. G Mohan,Consultant,"MBBS, MS (E.N.T)",E.N.T,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Sarjapur | Narayana Clinic, HSR Layout",28th Dec,8067506838.0,4.0
+3420,Dr. Bharathi Arunan,Associate Consultant,"MBBS, DM (Infectious Diseases)",Infectious Diseases,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+104973,Dr. Poorva Haridas,Consultant,DrNB (Medical Gastroenterology),Medical Gastroenterology,"Narayana Clinic, Kanakapura Road | Narayana Hospital - Banashankari, Bangalore | Narayana Clinic, Nagarabhavi",28th Dec,8068038436.0,4.0
+105090,Dr. Richa Lakhotia,,,,"Narayana Clinic, Harlur Road",28th Dec,,4.0
+105114,Dr. Priyanka Krishna,Consultant,"MBBS, MD (Paediatrics)",Paediatric Medicine,"Narayana Clinic - Banashankari, Bangalore",28th Dec,,4.0
+140,Dr. Suman M B,"Senior Consultant, Clinical Lead","MBBS, MS (Orthopaedics), Fellowship (Musculo Skeletal Oncology)",Musculoskeletal Oncology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+2216,Dr. Anirudh J Shetty,Consultant,"MBBS, MD (General Medicine), DM (Endocrinology & Diabetology)","Endocrinology, Diabetes & Metabolic Medicine","Mazumdar Shaw Medical Centre, Bangalore | Narayana Multispeciality Hospital, HSR Bangalore | Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+2546,Dr. Suraj Narasimhan A,Senior Consultant,"MBBS, MD (General Medicine), DM (Cardiology), FNB (Interventional Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+2881,Dr. Aarti Sunil Kamath,Consultant,"MBBS, DNB (General Medicine)",General Medicine,"Narayana Clinic, Chandapura | Narayana Clinic, Electronic City",28th Dec,8067506838.0,4.0
+91,Dr. Pavithra Nagaraj,Senior consultant,"MBBS, MD (Paediatrics), Fellowship (Paediatric Endocrinology)",Paediatric Endocrinology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Hospital - Banashankari, Bangalore",28th Dec,8067506836.0,4.0
+278,Dr. Mohamed Shies Sadat,Consultant,"MBBS, MS (General Surgery), Fellowship (Minimal Invasive Surgery)",General Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Kanakapura Road",28th Dec,8067506836.0,4.0
+303,Dr. Zameer M M,Senior Consultant,"MBBS, MS (General Surgery), MCh (Paediatric Surgery), MRCS (Paediatric Surgery)",Paediatric Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+2797,Dr. Sunith Kumar Alva Kandavar,Consultant,"MBBS, DLO (E.N.T), MS (E.N.T)",E.N.T,"Narayana Clinic, HSR Layout | Narayana Clinic, Harlur Road",28th Dec,8067506838.0,4.0
+2905,Dr. Safina Kauser,Consultant,"MBBS, MS (E.N.T)",E.N.T,"Narayana Clinic, Kanakapura Road | Narayana Hospital - Banashankari, Bangalore | Narayana Clinic, JP Nagar",28th Dec,8068038436.0,4.0
+101989,Dr. Keshava Murthy Shankariah,"Senior Consultant, Clinical Lead - Cardiac Anaesthesia","MBBS, DNB (Anaesthesiology), MD (Anaesthesiology)",Anaesthesiology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+101990,Dr. Muralidhar Kanchi,"Senior Consultant, Director - Academics","MBBS, MD (Anaesthesiology), Fellowship (Cardiac Anaesthesiology)",Anaesthesiology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+104804,Dr. Basavaraj,Consultant,"MBBS, MD (Radiodiagnosis), DNB (Radiodiagnosis), Fellowship (Radiodiagnosis), PDCC (Interventional Radiology)",Interventional & Endovascular Radiology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+104879,Dr. Punith SB,Consultant,"MBBS, MD(General Medicine), DM Neurology, DrNB Neurology",Neurology,"Narayana Hospital - Banashankari, Bangalore | Narayana Clinic, Jayanagar | Narayana Clinic, JP Nagar",28th Dec,8068038436.0,4.0
+105043,Dr. Ujjwala Mantha,Consultant,"MBBS, MD (Paediatrics), Fellowship in Neonatology, Fellowship in Neonatal-Perinatal Medicine",MD (Paediatrics),"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,,4.0
+101772,Dr. Rakshitha N S,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Clinic, Electronic City",28th Dec,,4.0
+101776,Dr. Siddhantapu Balakrishna,Consultant,"MBBS, DNB (General Medicine)",General Medicine,"Narayana Clinic, Manipal County",28th Dec,8068617787.0,4.0
+101928,Dr. Brindha Balasubramanian,Consultant,"MBBS, MD (Peadiatric), Fellowship (Paediatric Emergency Medicine)",Paediatric Medicine,"Narayana Clinic, HSR Layout",28th Dec,8067506838.0,4.0
+65,Dr. Suma Raju,Consultant,"MBBS, ABIM (General Medicine), ABIM (Nephrology)",Nephrology,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, HSR Layout | Narayana Clinic, JP Nagar",28th Dec,8067506836.0,4.0
+192,Dr. SrikrishnaÂ  S V,Senior Consultant,"MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery)",Thoracic Surgery,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+800,Dr. Vijayalakshmi S Dhaded,Visiting Consultant,"MBBS, MD (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+970,Dr. Satheesh S,Senior Consultant,"MBBS, MD (Paediatrics), Fellowship (Paediatric Cardiology)",Paediatric Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+971,Dr. Kiran V S,Senior Consultant,"MBBS, DCH (Paediatrics), DNB (Paediatrics), Fellowship (Paediatric Cardiology)",Paediatric Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+1165,Dr. Shamina Bawa,Visiting Consultant,"BDS, MDS (Conservative dentistry & Endodontics)",Dental,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506836.0,4.0
+1449,Dr. Prakash R,Consultant,"MBBS, MD (Paediatrics), Fellowship (Paediatric Cardiology)",Paediatric Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+1455,Dr. Trupti C Kolur,Consultant,"BDS, MDS (Oral & Maxillo Facial Surgery), Fellowship (Oral Oncology)",Head & Neck Oncology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+1729,Dr. Anumalasetty Lakshmi Kumari,Consultant,"MBBS, DGO (Obstetrics & Gynaecology), Fellowship (Reproductive Medicine)",Obstetrics & Gynaecology,"Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+2522,Dr. Hashmath Khanum B N,Consultant,"MBBS, MD (Radiation Oncology), Fellowship (Clinical Oncology & Research)",Radiation Oncology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+2574,Dr. Amrita Himalayani,Consultant,"MBBS, MD (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+2662,Dr. Farah Khan,Associate Consultant,"MBBS, DNB (General Medicine)",General Medicine,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+101805,Dr. Shridhar Mulugund,Consultant,"MBBS, D-ortho (Orthopaedics)",Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+101954,Dr. Murugesan C,Senior Consultant,"MBBS, MD (Anaesthesiology)",Anaesthesiology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+104770,Dr. Shushma Venkat,Consultant,"MBBS, MS (Obstetrics and Gynaecology), DNB (Obstetrics & Gynaecology), Fellowship (Fetal Medicine)",Obstetrics & Gynaecology,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Electronic City | Narayana Clinic, Harlur Road",28th Dec,,4.0
+104805,Dr. Dheeraj Kumar Tiwari,"Senior Consultant, Clinical Lead","MD (Physician), DNB (Radiodiagnosis), Fellowship (Interventional Radiology)",Interventional & Endovascular Radiology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+104838,Dr. Dheeraj T | Dr. Adithya S | Dr. Vineeth KM,,,,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,,4.0
+105037,Dr. Shanbhag Namrata Chetan,Consultant,"MBBS, MD (Dermatology Venereology & Leprosy)",Dermatology,"Narayana Clinic, Nagarabhavi",28th Dec,,4.0
+105086,Dr. Dhiyanesh k,Consultant,"MBBS, MS Ortho, Fellowship in Spine Surgery",,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Jayanagar | Narayana Clinic, JP Nagar",28th Dec,,4.0
+105070,Dr. Jaidev S,Consultant Neurosurgeon and Spine Surgeon,"MBBS, MS (General Surgery), MCh, Fellowship / advanced training in Endoscopic MIS and Robotic Spine Surgery",Neurosurgery,"Narayana Hospital - Banashankari, Bangalore | Narayana Clinic, Nagarabhavi | Narayana Clinic, Jayanagar | Narayana Clinic, JP Nagar | Narayana Clinic - Banashankari, Bangalore",28th Dec,,4.0
+101976,Dr. Ramneek Mittal,Consultant,"MBBS, DM (Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Electronic City | Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+465,Dr. Rajendra Reddy,Senior Consultant,"MBBS, MS (Traumatology & Orthopaedics), Fellowship (Clinical Fellow in Paediatric Orthopaedics)",Orthopaedic Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506836.0,4.0
+101933,Dr. Mandla Swetha Madhuri,Consultant,"MBBS, DNB (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Manipal County",28th Dec,8062154200.0,4.0
+101940,Dr. Basha J Khan,"Senior Consultant, Director - Lung Transplant Program","MBBS, MRCP (General Medicine), MD (Pulmonary Medicine), Fellowship (Critical Care Medicine), Fellowship (Lung Transplant)",Pulmonology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+105067,Dr. Vinayaka GP,Consultant,MD (General Medicine),General Medicine,"Narayana Hospital - Banashankari, Bangalore",28th Dec,,4.0
+105058,Dr. Sumana C V,Consultant,MBBS; DLO (E.N.T); DNB (E.N.T),,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,,4.0
+105106,Dr. Sandhya Appachu,Senior Consultant Medical Oncologist,"MBBS, MD (General Medicine), DM (Medical Oncology)",Medical Oncology,"Narayana Hospital - Banashankari, Bangalore",28th Dec,,4.0
+147,Dr. Sharma Vasanth Kumar,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Clinic, Sarjapur",28th Dec,8067506836.0,4.0
+3076,Dr. Arunkumar Ullegaddi,Consultant,"MBBS, MD (General Medicine), DM (Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, Manipal County | Narayana Clinic, JP Nagar",28th Dec,8067506836.0,4.0
+104837,Dr. Nihal Rai B,Consultant,"MBBS, MD (Dermatology Venereology & Leprosy)",Dermatology,"Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout | Narayana Aarogyam, Prestige Tech Park",28th Dec,,4.0
+1956,Dr. Niviea C,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+2054,Dr. Mahesh M,Associate Consultant,"MBBS, D-ortho (Orthopaedics), DNB (Orthopaedics), Fellowship (Pelvic Acctabulum Trauma)",Orthopaedic Surgery,"Narayana Clinic, Harlur Road | Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+2289,Dr. Vijetha J,Consultant,"MBBS, DNB (Radiotherapy), DNB (Radiation Oncology)",Radiation Oncology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+2444,Dr. Natashya Hilda Sima,Visiting Consultant,"MBBS, MS (ENT)",E.N.T,"Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+2845,Dr. Nithin J,Consultant,"MBBS, MD (General Medicine), DM (Nephrology)",Nephrology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8062154509.0,4.0
+3368,Dr. Yathisha S R,Associate Consultant,"MBBS, MS (Orthopaedics)",Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Nagarabhavi | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+3464,Dr. Sunil Kumar N,Consultant,"MBBS, MD (General Medicine), DM (Gastroenterology)",Medical Gastroenterology,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout | Narayana Clinic, JP Nagar",28th Dec,8067506836.0,4.0
+101846,Dr. Buddiga Lakshmi Swetha,Consultant,"MBBS, DNB (Family Medicine)",Family Medicine,"Narayana Clinic, Kanakapura Road",28th Dec,,4.0
+101925,Dr. Palak Pankaj Mehta,Consultant,"MBBS, DNB (Paediatrics)",Paediatric Medicine,"Narayana Clinic, Sarjapur | Narayana Clinic, Manipal County | Narayana Clinic, Harlur Road",28th Dec,8062154200.0,4.0
+104771,Dr. Sahana H,Consultant,"MBBS, MD (Paediatrics), Fellowship (Neonatology)",Paediatric Medicine,"Narayana Clinic, JP Nagar | Narayana Clinic, Kanakapura Road",28th Dec,,4.0
+104970,Dr. Swathi G,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Clinic, Electronic City | Narayana Clinic, Manipal County",28th Dec,,4.0
+104983,Dr. Madhu B Jagalasar,Consultant,"MBBS, MD(Pead), DM Neonatology, MBA",Neonatology,"Narayana Hospital - Banashankari, Bangalore",28th Dec,8068038436.0,4.0
+105019,Dr. Arinana Joji Babu,Consultant,"MBBS, DCH (Child Health)",Paediatric Medicine,"Narayana Clinic, Electronic City | Narayana Clinic, Chandapura",28th Dec,,4.0
+124,Dr. Darshan B N,Consultant,"MBBS, MD (General Medicine), DrNB (Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, Jayanagar | Narayana Clinic, JP Nagar",28th Dec,8067506836.0,4.0
+104825,Dr. Supreet Kaur Dhillon,Consultant,"MBBS, MD (Dermatology Venereology & Leprosy), Fellowship (Aesthetic Dermatology)",Dermatology,"Narayana Clinic, Sarjapur | Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout",28th Dec,,4.0
+385,Dr. Mahesh Meda,Visiting Consultant,"MBBS, DLO (E.N.T), DNB (E.N.T)",E.N.T,"Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Sarjapur",28th Dec,8067506836.0,4.0
+1925,Dr. Kazim Mahmood,Consultant,"MBBS, DNB (Orthopaedics), MS (Orthopaedics), FNB (Trauma & Acute Care Surgery)",Orthopaedic Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506836.0,4.0
+101935,Dr. Sheela R Gajapathy,Consultant,"MBBS, MD (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, Sarjapur",28th Dec,8068617787.0,4.0
+101775,Dr. Khudsiya Firdose,Consultant,"MBBS, MD (Family Medicine), DNB (Family Medicine)",Family Medicine,"Narayana Clinic, Jayanagar | Narayana Clinic, JP Nagar",28th Dec,8068617787.0,4.0
+104831,Dr. B Sri Sai Deepthi,Consultant,"MBBS, MD (Paediatrics)",Paediatric Medicine,"Narayana Clinic, Harlur Road | Narayana Clinic, HSR Layout",28th Dec,,4.0
+104834,Dr. Shiji Padman,Consultant,"MBBS, DNB (Family Medicine)",Family Medicine,"Narayana Clinic, HSR Layout",28th Dec,,4.0
+3220,Dr. Lokesh Holagundi,Consultant,"MBBS, D-ortho (Orthopaedics), DNB (Orthopaedics)",Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+1991,Dr. Nagendra Prasad K,Consultant,"MBBS, MS (Orthopaedics)",Orthopaedic Surgery,"Narayana Clinic, Electronic City",28th Dec,8067506836.0,4.0
+101756,Dr. Varsha Babu Hunashikatti,Consultant,"MBBS, MD (Dermatology & Venerelogy)",Dermatology,"Narayana Clinic, Kanakapura Road | Narayana Clinic, Jayanagar | Narayana Clinic, JP Nagar",28th Dec,,4.0
+101771,Dr. Nisha Jovita Mathias,Consultant,"MBBS, MD (General Medicine)",General Medicine,"Narayana Clinic, Kanakapura Road | Narayana Clinic, JP Nagar",28th Dec,,4.0
+101806,Dr. Kirantej D,Associate Consultant,"MBBS, MS (Orthopaedics), Fellowship (Spine Surgery)",Orthopaedic Surgery,"Narayana Clinic, HSR Layout | Narayana Clinic, Sarjapur",28th Dec,8067506836.0,4.0
+101844,Dr. Kavya J,Consultant,"MBBS, MD (Paediatrics)",Paediatric Medicine,"Narayana Clinic, Kanakapura Road | Narayana Clinic, Nagarabhavi",28th Dec,8067506836.0,4.0
+101877,Dr. Ujwala B U,Consultant,"MBBS, MS (Obstetics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Clinic, JP Nagar",28th Dec,,4.0
+101887,Dr. Prashanth Hudge,Junior Consultant,"MBBS, MS (General Surgery), FIAGES; DrNB Urology",Urology,"Narayana Hospital - Banashankari, Bangalore | Narayana Clinic, Electronic City | Narayana Clinic, Jayanagar | Narayana Clinic, Manipal County",28th Dec,,4.0
+101894,Dr. Devipriya S,Junior Consultant,"MBBS, DNB (Respiratory Medicine)",Pulmonology,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,,4.0
+104882,Dr. Vikram Vadiraja Mangalvedi,Consultant,"MBBS, DNB (Family Medicine), MD (General Medicine)",General Medicine,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,,4.0
+104972,Dr. SRIVATSA SUBRAMANYA,Consultant,"MBBS, MS (Ortho), DNB (Ortho), Fellowship in Knee, Fellowship in Shoulder & Elbow, Fellowship in Orthopaedic Trauma",Orthopaedic Surgery,"Narayana Clinic, Kanakapura Road | Narayana Hospital - Banashankari, Bangalore | Narayana Clinic, Nagarabhavi",28th Dec,8068038436.0,4.0
+104974,Dr. Anurag Ranjan,Consultant,"MBBS, Certificate (Diabetology)",General Medicine,"Narayana Clinic, Nagarabhavi",28th Dec,,4.0
+105084,Dr. Deepashree K R,Consultant,"MBBS, MD (Paediatric Medicine), Fellowship (Neonatology)",Paediatric Medicine,"Narayana Clinic, JP Nagar",28th Dec,,4.0
+105009,Dr. Disha Dip,Visiting Consultant,"BDS, MDS (Oral & Maxillo Facial Surgery), PUC (Science)",Cranio-Maxillo Facial Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,,4.0
+105065,Sudharshini GV,Physiotherapist,Bachelor of Physiotherapy (BPT),,"Narayana Hospital - Banashankari, Bangalore",28th Dec,,4.0
+105099,Dr. Anju Victor,Consultant,"MBBS, DNB (Family Medicine)",Family Medicine,"Narayana Clinic - Banashankari, Bangalore",28th Dec,,4.0
+59,Dr. Nitin Kumar Hegde,Consultant,"MBBS, MD (General Medicine), Certificate (Nephrology)",Nephrology,"Mazumdar Shaw Medical Centre, Bangalore",28th Dec,8067506836.0,4.0
+2164,Dr. Abhinandan S Punit,Senior Consultant & Clinical Lead,MS; DNB; MCH (Orthopaedics); MSc (Sports Medicine) European Board Certified; FEBOT; PGDIP (CAOS); Fellowship in Robotic Joint Replacement and Sports Medicine.,Orthopaedic Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Clinic, Kanakapura Road | Narayana Clinic, Electronic City | Narayana Clinic, HSR Layout",28th Dec,8067506836.0,4.0
+166,Dr. Prasenjit Sutradhar,Consultant,"MBBS, DNB (General Surgery), DrNB (Vascular Surgery)",Vascular & Endovascular Surgery,"Mazumdar Shaw Medical Centre, Bangalore | Narayana Multispeciality Hospital, HSR Bangalore | Narayana Clinic, Electronic City | Narayana Clinic, Hosur",28th Dec,8067506836.0,4.0
+658,Dr. Deepak Padmanabhan,"Senior Consultant, Strategic Lead - Cardiac EP Collegium","MBBS, MD (General Medicine), DM (Cardiology), Fellowship (Electrophysiology), Fellowship (Advanced Adult Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",28th Dec,8067506836.0,4.0
+118,Dr. Barendra Kumar Raut,Consultant,"MBBS, MD (General Medicine), DM (Cardiology), Fellowship (Interventional Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore | Narayana Clinic, Chandapura | Narayana Clinic, Sarjapur",28th Dec,8067506836.0,4.0
+2846,Dr. Ritesh G V,consultant,"MBBS, MS (General Surgery), FRCS (Advanced Laproscopy)",General Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",28th Dec,8067506838.0,4.0
+105113,Dr. K Dhanunjay Naidu,Consultant,"MBBS, MD (Paediatrics)",Paediatric Medicine,"Narayana Clinic, Chandapura | Narayana Clinic, Electronic City",27th Dec,,4.0
+105045,Dr. Dinraj T V,Consultant,"MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery)",Thoracic & Vascular Surgery; Thoracic Surgery,"Mazumdar Shaw Medical Centre, Bangalore",,,4.0
+105104,Dr. Nutan N M Kalburgi,Consultant Anaesthesiologist,"MBBS, MD (Anaesthesiology & Critical Care Medicine)",Anaesthesiology,"Narayana Hospital - Banashankari, Bangalore",,,4.0
+105100,Dr Varun Shetty/ Debajyoti Paul,,,,"Narayana Institute of Cardiac Sciences, Bangalore",,,4.0
+104985,Dr. Shilpa S,Consultant,DNB (Anaesthesiology),Adult Critical Care Medicine,"Narayana Hospital - Banashankari, Bangalore",,,4.0
+104984,Dr. Jayasree B,Senior Registrar,"MBBS, FCC, FCCMED, CPCDM",Adult Critical Care Medicine,"Narayana Hospital - Banashankari, Bangalore",,,4.0
+105038,Dr. Pallavi Mehta,,,,"Mazumdar Shaw Medical Centre, Bangalore",,,4.0
+105030,Shubham Bayen,,,,"Narayana Clinic, Electronic City",,,4.0
+105056,Dr. Pranitha Chandrashekar,Senior Registrar,"MBBS, MD ANESTHESIOLOGY",,"Narayana Hospital - Banashankari, Bangalore",,,4.0
+105016,Dr. Viswa Abhishek N,Junior Consultant,"MBBS, DA (Anaesthesiology), DNB (Anaesthesiology)",Anaesthesiology,"Narayana Hospital - Banashankari, Bangalore",,8068038436.0,4.0
+105015,Dr. Saranya Ramesh Nambiar,Senior Registrar,"MBBS, MS (E.N.T)",E.N.T,"Narayana Hospital - Banashankari, Bangalore",,,4.0
+105013,Dr. Varun Kumar Gupta,Senior Consultant,"MBBS, DA, DNB (Anaesthesiology), Fellowship in Regional Anaesthesia and Pain Management, Fellowship in Pain Management",Anaesthesiology,"Narayana Hospital - Banashankari, Bangalore",,8068038436.0,4.0
+39,Dr. Saji M J,Consultant,"MBBS, MS (Orthopaedics), Fellowship (Orthopaedics)",Orthopaedic Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",,8067506836.0,4.0
+48,Dr. Paul Christadas Salins,Senior Consultant,"BDS, FDS (Dental Surgery), MDS (Cranio maxillo facial Surgery), FFD (Oral Surgery)",Cranio-Maxillo Facial Surgery,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+81,Dr. Ashley Lucien Joseph D Cruz,Senior Consultant,"MBBS, MS (General Surgery), MCh (Paediatric Surgery)",Paediatric Surgery,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+111,Dr. Praveen Kumar,"Senior Consultant, Medical Director","MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+114,Dr. Ramesh Seshadri,Senior Consultant,"MBBS, MS (General Surgery), DrNB (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+116,Dr. Raghu M G,Senior Consultant,"MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery; Paediatric & Congenital Heart Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+123,Dr. Dhaded Sanjay Basavaraj,Senior Consultant,"MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+137,Dr. Manoj Kumar Singh,Consultant,"MBBS, MD (General Surgery), Fellowship (Liver Transplantation & Regenerative Medicine), Fellowship (Clinical Transplant)",Liver Transplantation and Hepatobiliary Surgery,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+142,Dr. Sanjay Kumar Bc,Senior Consultant,"MBBS, MD (Anaesthesiology)",Anaesthesiology,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+168,Dr. Vimal Bhardwaj,Consultant,"MBBS, MD (Anaesthesiology), FNB (Critical Care Medicine)",Adult Critical Care Medicine,"Narayana Health City, International Wing",,8067506836.0,4.0
+207,Dr. Srikant Venkatakrishnan,Consultant,"MBBS, MD (Physical Medicine & Rehabilitation), Fellowship (Neurological Rehabilitation)",Physical Medicine & Rehabilitation,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+651,Dr. Varun Shetty,Senior Consultant,"MBBS, DrNB (Cardio Thoracic & Vascular Surgery), FRCS (Cardiac Thoracic Surgery)",Adult Cardiac Surgery; Paediatric & Congenital Heart Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+652,Dr. Kiran K,Senior Consultant,"MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+661,Dr. Colin John,Senior Consultant,"MBBS, MS (General Surgery), FRACS (Cardio Thoracic & Vascular Surgery)",Paediatric & Congenital Heart Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+675,Dr. Julius Punnen,"Senior Consultant, Director - Advanced Cardio-Pulmonary Therapies, Adult Cardiac Surgery","MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery), Fellowship (Cardiothoracic Surgery & Transplantation)",Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+676,Dr. Sudesh Prabhu,Senior Consultant,"MBBS, MS (General Surgery), DNB (General Surgery), MCh (Cardio Thoracic & Vascular Surgery)",Paediatric & Congenital Heart Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+702,Dr. George K Varghese,Senior Consultant,"MBBS, MD (General Medicine), Fellowship (Infectious Disease), MSc (Clinical Tropical Medicine)",Infectious Diseases,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+966,Dr. Parimala P Nath,Junior Consultant,"MBBS, DCH (Paediatrics)",Paediatric Cardiology,"Narayana Health City, International Wing",,8062154200.0,4.0
+1200,Dr.VijayaRaghavaReddy,Visiting Consultant,"MBBS, MS (General Surgery), MCh (Plastic Surgery)",Plastic Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",,8067506836.0,4.0
+1202,Dr. K Arati Rao,Visiting Consultant,"BDS, MDS (Cranio maxillo facial Surgery)",Cranio-Maxillo Facial Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",,8067506836.0,4.0
+1412,Dr. Dibya Prakash Sahu,Consultant,"MBBS, DrNB (Cardio Thoracic & Vascular Surgery)",Paediatric & Congenital Heart Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+1425,Dr. Anindita Bhattacharya,Visiting Consultant,"PHD (Psychology), MPHIL (Psychology)",Clinical Psychology,"Narayana Clinic, Sarjapur",,8067506836.0,4.0
+1480,Dr. Praveen R Tambrallimath,Senior Consultant,"MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery; Paediatric & Congenital Heart Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+1486,Dr. Riyan S. Shetty,"Senior Consultant, Director - Paediatric Intensive Care, Paediatric Critical Care Medicine","MBBS, MD (Anaesthesiology)",Paediatric Critical Care Medicine,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+1487,Dr. Balasubramanian S,Consultant,"MBBS, MD (Paediatrics)",Paediatric Critical Care Medicine,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+1488,Dr. Ganesh Sambandamoorthy,Senior Consultant,"MBBS, MD (Paediatrics), MRCPCH (Paediatrics & Child Health)",Paediatric Critical Care Medicine,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+1731,Dr. Shekhar Rao,Senior Consultant,"MBBS, MS (General Surgery), DrNB (Cardio Thoracic & Vascular Surgery), MCh (Cardio Thoracic & Vascular Surgery)",Paediatric & Congenital Heart Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+1750,Dr. Shreesha Shankar Maiya,"Senior Consultant,Director-Paediatric Cardiology, Associate Director-Cath Lab Services, Paediatric Cardiology","MBBS, DCH (Paediatrics), CCST (Paediatric Cardiology)",Paediatric Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+1816,Dr. Viju Wilben V,"Senior Consultant, Clinical Lead - Emergency Medicine","MBBS, MD (Emergency Medicine)",Emergency Medicine,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+2063,Dr. Adarsh Babu K,Visiting Consultant,"MBBS, DNB (Orthopaedics)",Orthopaedic Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",,8062154200.0,4.0
+2149,Dr. Arun Ranganathan,"Senior Consultant, Director - Orthopaedics, Spine Surgery & Trauma","MBBS, Diploma (Orthopaedics), FRCS (Trauma & Orthopaedics), MRCS (Trauma & Orthopaedics), DM (Spine Surgery)",Orthopaedic Surgery; Spine Surgery,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+2181,Dr. Makwana Rohan Kiritkumar,Consultant,"MBBS, DrNB (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+2213,Dr. Anup Charles S,Senior Consultant,"MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery), Fellowship (Paediatric Cardiac Surgery)",Paediatric & Congenital Heart Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+2455,Dr. Prajwal N,Visiting Consultant,"MBBS, MS (Orthopaedics), FNB (Spine Surgery)",Orthopaedic Surgery,"Narayana Clinic, Electronic City",,8067506836.0,4.0
+2476,Dr. Sonali Ray,Senior Consultant,"MBBS, MD (Family Medicine), ABFM (Family Medicine)",Family Medicine,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+2559,Dr. Narendra C Sagar,Consultant,"MBBS, MD (Radiodiagnosis)",Radiology,"Narayana Clinic, Electronic City",,8067506836.0,4.0
+2560,Dr. P Karpagam,Consultant,"MBBS, DA (Anaesthesiology)",Anaesthesiology,"Narayana Multispeciality Hospital, HSR Bangalore",,8067506836.0,4.0
+2814,Dr. Uday Kumar S B,Visiting Consultant,"MBBS, MS (Orthopaedics)",Orthopaedic Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",,8062154200.0,4.0
+2926,Dr. Naushad Ahmed Peeran,Visiting Consultant,"MBBS, MD (General Medicine), DrNB (Cardiology)",Adult Cardiology,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+2961,Dr. Shri Harsha Krishna,"Senior Consultant,Clinical Lead -Neuroradiology","MBBS, MD (Radiodiagnosis), Fellowship (Neuroradiology), Fellowship (Neuroradiology)",Radiology,"Narayana Clinic, Chandapura",,8067506836.0,4.0
+2983,Dr. Gagan Khullar,Consultant,"MBBS, DrNB (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+3148,Dr. Suddhasatta Ghosh,Consultant,"MD (Physician), DNB (Paediatrics), Fellowship (Paediatric Intensive Care)",Paediatric Critical Care Medicine,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+3149,Dr. Chithambara Thanu S K,Associate Consultant,"MBBS, MD (Paediatrics), Fellowship (Paediatric Intensive Care)",Paediatric Critical Care Medicine,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+3162,Dr. Rajesh Govardhan Hegde,Senior Consultant,"MBBS, MD (Paediatrics)",Paediatric Critical Care Medicine,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+3282,Dr. Abhishek S,Consultant,"MBBS, MD (Anaesthesiology), Fellowship (Critical Care Medicine), Fellowship (Critical Care Medicine)",Adult Critical Care Medicine,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+3301,Dr. Shraddha Modi,Associate Consultant,"MBBS, MS (General Surgery), Fellowship (Breast Oncology)",Breast Oncology & Oncoplastic Surgery,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+3318,Dr. Manoj Kumar P K,Associate Consultant,"MBBS, DA (Anaesthesiology), MD (Anaesthesiology)",Anaesthesiology,"Narayana Multispeciality Hospital, HSR Bangalore",,,4.0
+3421,Dr. Manjunath R,Senior Consultant,"MBBS, MD (Anaesthesiology), Fellowship (Cardiac Anaesthesiology)",Anaesthesiology,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+3458,Dr. Vandana Singh,Senior Registrar,"MBBS, DNB (Obstetrics & Gynaecology)",Obstetrics & Gynaecology,"Narayana Multispeciality Hospital, HSR Bangalore",,,4.0
+3466,Dr. Ashwini R,Consultant,"MBBS, DLO (E.N.T), DNB (E.N.T)",E.N.T,"Narayana Clinic, Chandapura",,8067506836.0,4.0
+3494,Dr. Abbu J,Consultant,"MBBS, MD (Radiodiagnosis)",Radiology,"Narayana Clinic, Harlur Road",,,4.0
+3610,Dr. Giri Prabhu V B,Consultant,"MBBS, MD (Radiodiagnosis)",Radiology,"Narayana Clinic, Chandapura",,,4.0
+3687,Dr. Akshay Shetty T,Visiting Consultant,"MBBS, MS (Orthopaedics), DNB (Orthopaedics)",Orthopaedic Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",,,4.0
+101714,Dr. Angad S Krishnan,Consultant,"MBBS, MD (Radiodiagnosis)",Radiology,"Narayana Clinic, Jayanagar",,,4.0
+101718,Dr. Ankita Srivastava,Consultant,"MBBS, MD (Paediatrics)",Paediatric Medicine,"Narayana Clinic, HSR Layout",,8068617787.0,4.0
+101760,Dr. Meghashree G,Consultant,"MBBS, MD (Dermatology And Cosmetology), Fellowship (Dermatosurgery)",Dermatology,"Narayana Clinic, Kanakapura Road",,,4.0
+101788,Dr. Kommidi Kavitha Reddy,Attending Consultant,MD (Physician),General Medicine,"Narayana Aarogyam, Prestige Tech Park",,8067506836.0,4.0
+101791,Dr. Syelesh A,Attending Consultant,"MD (Physician), MD (Ukraine) (Emergency Medicine)",General Medicine,"Narayana Clinic, HSR Layout | Narayana Clinic, Kanakapura Road",,8067506836.0,4.0
+101793,Dr. Praveen Kumar S,Consultant,"MBBS, MD (Neurology), DM (Neurology)",Neurology,"Narayana Clinic, Jayanagar",,8067506838.0,4.0
+101800,Dr. Sheethal N Kumar,Associate Consultant,"MBBS, PGDGM (Geriatric Medicine), DNB (Family Medicine)",Executive Health Checkup,"Narayana Health City, International Wing",,8067506836.0,4.0
+101865,Dr. Nisha Buchade,Consultant,"MBBS, MS (Obstetrics & Gynaecology), Fellowship (Gynaecology & Robotic Surgery)",Gynaecology,"Narayana Clinic, Kanakapura Road",,,4.0
+101931,Dr. Anamika Krishnan,Associate Consultant,"MBBS, DNB (Paediatrics)",Paediatric Medicine,"Narayana Multispeciality Hospital, HSR Bangalore",,,4.0
+101938,Dr. Divya S K,Consultant,"MBBS, DNB (Psychiatry), MD (Psychiatry)",Psychiatry,"Narayana Clinic, Jayanagar",,,4.0
+101960,Dr. Siddappa Sunaina,Consultant,"MBBS, Fellowship (Diabetology)",General Medicine,"Narayana Clinic, Jayanagar",,8067506836.0,4.0
+101965,Dr. Mohammed Taher Mujahid,Consultant,"MBBS, MS (General Surgery), MCh (Urology)",Urology,"Narayana Clinic, Sarjapur",,,4.0
+101994,Dr. Sundar Kanchibhotla,Consultant,"MBBS, DrNB (Cardio Thoracic & Vascular Surgery)",Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+102439,Dr. Manohar C V,Visiting Consultant,"MBBS, D-ortho (Orthopaedics), DNB (Orthopaedics)",Orthopaedic Surgery,"Narayana Multispeciality Hospital, HSR Bangalore",,,4.0
+103425,Dr. Sujith N S,Consultant,"MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery), Fellowship (Paediatric Cardiac Surgery)",Paediatric & Congenital Heart Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+103573,Dr. Paritosh Ballal,Consultant,"MBBS, MS (General Surgery), MCh (Cardio Thoracic & Vascular Surgery), Fellowship (Adult Cardiac Surgery)",Adult Cardiac Surgery,"Narayana Institute of Cardiac Sciences, Bangalore",,8067506836.0,4.0
+103785,Dr. Sowmini Smitha John,Consultant,"MBBS, DMRD (Radiodiagnosis)",Radiology,"Narayana Clinic, HSR Layout",,,4.0
+104749,Dr. Ashna Manoj,Associate Consultant,"MBBS, MD (Anaesthesiology)",Anaesthesiology,"Narayana Multispeciality Hospital, HSR Bangalore",,,4.0
+104801,Dr. MANU P THOMAS,Consultant,"MBBS, DNB (Anaesthesiology), DrNB (Critical Care Medicine)",Anaesthesiology,"Mazumdar Shaw Medical Centre, Bangalore",,8067506836.0,4.0
+104806,Dr. Adithya Shetty,Associate Consultant,"MBBS, MD (Radiology), DrNB (Interventional & Endovascular Radiology)",Interventional & Endovascular Radiology,"Narayana Multispeciality Hospital, HSR Bangalore",,,4.0
+104814,Dr. Vineeth K M,Associate Consultant,"MBBS, MD (Radiology), DrNB (Interventional & Endovascular Radiology)",Interventional & Endovascular Radiology,"Narayana Multispeciality Hospital, HSR Bangalore",,8067506836.0,4.0
+104896,Dr. Vijaya Kumar S,Consultant,"MBBS, DNB (Anaesthesiology)",Anaesthesiology,"Narayana Multispeciality Hospital, HSR Bangalore",,,4.0
+104919,Dr. Neeraj Raj B,Consultant,"MBBS, MD (Psychiatry)",Psychiatry,"Narayana Clinic, Kanakapura Road",,,4.0

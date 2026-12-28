@@ -1,0 +1,25 @@
+{
+    "search_details": {
+        "user_latitude": 12.9177,
+        "user_longitude": 77.6233,
+        "radius_km": 2.0,
+        "specialty": "Cardiology"
+    },
+    "summary": {
+        "total_records": 1,
+        "unique_doctors": 1
+    },
+    "doctors": [
+        {
+            "doctor_id": 118,
+            "doctor_name": "Dr. Barendra Kumar Raut",
+            "specialty": "Adult Cardiology",
+            "qualification": "MBBS, MD (General Medicine), DM (Cardiology), Fellowship (Interventional Cardiology)",
+            "designation": "Consultant",
+            "hospital_id": 6,
+            "hospital_name": "Narayana Clinic, Sarjapur",
+            "address": "Above HDFC Bank, 83/3 Doddakannelli, Sarjapura Main Road Bangalore, Karnataka - 560035",
+            "distance_km": 1.29
+        }
+    ]
+}
