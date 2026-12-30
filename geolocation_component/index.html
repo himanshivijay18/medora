@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      @keyframes medSpin {
+        to { transform: rotate(360deg); }
+      }
+
+      body {
+        margin: 0;
+        color: #0b2545;
+        font: 600 13px "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+      }
+
+      #status {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        min-height: 36px;
+      }
+
+      #spinner {
+        width: 15px;
+        height: 15px;
+        flex: 0 0 15px;
+        border: 2.5px solid #cbd5e1;
+        border-top-color: #0d9488;
+        border-radius: 50%;
+        animation: medSpin 0.8s linear infinite;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="status"><span id="spinner"></span><span id="message">Detecting your location...</span></div>
+    <script>
+      let requestStarted = false;
+      const message = document.getElementById("message");
+      const spinner = document.getElementById("spinner");
+
+      function send(type, data) {
+        window.parent.postMessage(
+          Object.assign({ isStreamlitMessage: true, type: type }, data || {}),
+          "*"
+        );
+      }
+
+      function finish(value) {
+        spinner.style.display = "none";
+        send("streamlit:setComponentValue", { value: value, dataType: "json" });
+      }
+
+      function requestLocation() {
+        if (!navigator.geolocation) {
+          finish({ errorMessage: "Geolocation is not available in this browser." });
+          return;
+        }
+
+        try {
+          navigator.geolocation.getCurrentPosition(
+            function (position) {
+              finish({
+                latitude: position.coords.latitude,
+                longitude: position.coords.longitude,
+              });
+            },
+            function (error) {
+              finish({
+                errorCode: error.code,
+                errorMessage: error.message,
+              });
+            },
+            { enableHighAccuracy: false, timeout: 10000 }
+          );
+        } catch (error) {
+          finish({ errorMessage: error.message || "Unable to request browser location." });
+        }
+      }
+
+      window.addEventListener("message", function (event) {
+        const data = event.data;
+        if (
+          event.source !== window.parent ||
+          !data ||
+          data.type !== "streamlit:render" ||
+          !data.args ||
+          !data.args.request ||
+          requestStarted
+        ) {
+          return;
+        }
+        requestStarted = true;
+        message.textContent = "Requesting your current location...";
+        requestLocation();
+      });
+
+      send("streamlit:componentReady", { apiVersion: 1 });
+      send("streamlit:setFrameHeight", { height: 48 });
+    </script>
+  </body>
+</html>
