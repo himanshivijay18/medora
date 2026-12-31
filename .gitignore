@@ -4,3 +4,6 @@ venv/
 __pycache__/
 *.pyc
 .streamlit/secrets.toml
+# Medora medical source files
+data/medical_sources/mplus_topics_*.xml
+data/medical_sources/medlineplus_chunks_test.json
