@@ -1,0 +1,5202 @@
+[
+    {
+        "chunk_id": "1010_1",
+        "topic": "E. coli Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1545_1",
+        "topic": "Ear Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1545_2",
+        "topic": "Ear Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1545_3",
+        "topic": "Ear Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1545_4",
+        "topic": "Ear Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1545_5",
+        "topic": "Ear Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "115_1",
+        "topic": "Ear Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "115_2",
+        "topic": "Ear Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4594_1",
+        "topic": "Earthquakes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "237_1",
+        "topic": "Eating Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "237_2",
+        "topic": "Eating Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "237_3",
+        "topic": "Eating Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "237_4",
+        "topic": "Eating Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "237_5",
+        "topic": "Eating Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "237_6",
+        "topic": "Eating Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "237_7",
+        "topic": "Eating Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "237_8",
+        "topic": "Eating Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "237_9",
+        "topic": "Eating Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "237_10",
+        "topic": "Eating Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6202_1",
+        "topic": "Ebola",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6202_2",
+        "topic": "Ebola",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6202_3",
+        "topic": "Ebola",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6202_4",
+        "topic": "Ebola",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6202_5",
+        "topic": "Ebola",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6202_6",
+        "topic": "Ebola",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5811_1",
+        "topic": "Ectopic Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5811_2",
+        "topic": "Ectopic Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5811_3",
+        "topic": "Ectopic Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5811_4",
+        "topic": "Ectopic Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1215_1",
+        "topic": "Eczema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1215_2",
+        "topic": "Eczema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1229_1",
+        "topic": "Edema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1594_1",
+        "topic": "Ehlers-Danlos Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "506_1",
+        "topic": "Elbow Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "529_1",
+        "topic": "Elder Abuse",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6280_1",
+        "topic": "Electrical Injuries",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "899_1",
+        "topic": "Electromagnetic Fields",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "899_2",
+        "topic": "Electromagnetic Fields",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3873_1",
+        "topic": "Emergency Medical Services",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3623_1",
+        "topic": "Emphysema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3623_2",
+        "topic": "Emphysema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3623_3",
+        "topic": "Emphysema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3623_4",
+        "topic": "Emphysema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3623_5",
+        "topic": "Emphysema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3623_6",
+        "topic": "Emphysema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3623_7",
+        "topic": "Emphysema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3623_8",
+        "topic": "Emphysema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "241_1",
+        "topic": "Encephalitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "241_2",
+        "topic": "Encephalitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "241_3",
+        "topic": "Encephalitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "241_4",
+        "topic": "Encephalitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "241_5",
+        "topic": "Encephalitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "241_6",
+        "topic": "Encephalitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "241_7",
+        "topic": "Encephalitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "496_1",
+        "topic": "End of Life Issues",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4316_1",
+        "topic": "Endocarditis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4316_2",
+        "topic": "Endocarditis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4316_3",
+        "topic": "Endocarditis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4316_4",
+        "topic": "Endocarditis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4316_5",
+        "topic": "Endocarditis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4316_6",
+        "topic": "Endocarditis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4316_7",
+        "topic": "Endocarditis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4316_8",
+        "topic": "Endocarditis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4316_9",
+        "topic": "Endocarditis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "475_1",
+        "topic": "Endocrine Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "243_1",
+        "topic": "Endometriosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "243_2",
+        "topic": "Endometriosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "243_3",
+        "topic": "Endometriosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "243_4",
+        "topic": "Endometriosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "243_5",
+        "topic": "Endometriosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4513_1",
+        "topic": "Endoscopy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_1",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_2",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_3",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_4",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_5",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_6",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_7",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_8",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_9",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_10",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_11",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6196_12",
+        "topic": "Enlarged Prostate (BPH)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "521_1",
+        "topic": "Environmental Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4589_1",
+        "topic": "Eosinophilic Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6967_1",
+        "topic": "Eosinophilic Esophagitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6967_2",
+        "topic": "Eosinophilic Esophagitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6967_3",
+        "topic": "Eosinophilic Esophagitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6967_4",
+        "topic": "Eosinophilic Esophagitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6967_5",
+        "topic": "Eosinophilic Esophagitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6967_6",
+        "topic": "Eosinophilic Esophagitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "244_1",
+        "topic": "Epilepsy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "118_1",
+        "topic": "Erectile Dysfunction",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3397_1",
+        "topic": "Ergonomics",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "245_1",
+        "topic": "Esophageal Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "246_1",
+        "topic": "Esophagus Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "246_2",
+        "topic": "Esophagus Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "246_3",
+        "topic": "Esophagus Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "246_4",
+        "topic": "Esophagus Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "246_5",
+        "topic": "Esophagus Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "246_6",
+        "topic": "Esophagus Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3176_1",
+        "topic": "Evaluating Health Information",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3176_2",
+        "topic": "Evaluating Health Information",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3176_3",
+        "topic": "Evaluating Health Information",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3176_4",
+        "topic": "Evaluating Health Information",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "490_1",
+        "topic": "Exercise and Physical Fitness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "490_2",
+        "topic": "Exercise and Physical Fitness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "490_3",
+        "topic": "Exercise and Physical Fitness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "490_4",
+        "topic": "Exercise and Physical Fitness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "490_5",
+        "topic": "Exercise and Physical Fitness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "490_6",
+        "topic": "Exercise and Physical Fitness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "490_7",
+        "topic": "Exercise and Physical Fitness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "490_8",
+        "topic": "Exercise and Physical Fitness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3012_1",
+        "topic": "Exercise for Children",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1530_1",
+        "topic": "Exercise for Older Adults",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "491_1",
+        "topic": "Eye Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6425_1",
+        "topic": "Eye Care",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6425_2",
+        "topic": "Eye Care",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6425_3",
+        "topic": "Eye Care",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6425_4",
+        "topic": "Eye Care",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6425_5",
+        "topic": "Eye Care",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6425_6",
+        "topic": "Eye Care",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "247_1",
+        "topic": "Eye Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "247_2",
+        "topic": "Eye Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "247_3",
+        "topic": "Eye Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "247_4",
+        "topic": "Eye Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "247_5",
+        "topic": "Eye Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4398_1",
+        "topic": "Eye Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "492_1",
+        "topic": "Eye Injuries",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5873_1",
+        "topic": "Eye Movement Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5404_1",
+        "topic": "Eyelid Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5404_2",
+        "topic": "Eyelid Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5404_3",
+        "topic": "Eyelid Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5404_4",
+        "topic": "Eyelid Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "201_1",
+        "topic": "Eyewear",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1574_1",
+        "topic": "Facial Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1481_1",
+        "topic": "Fainting",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1661_1",
+        "topic": "Falls",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1661_2",
+        "topic": "Falls",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1661_3",
+        "topic": "Falls",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4484_1",
+        "topic": "Family History",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "525_1",
+        "topic": "Family Issues",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5324_1",
+        "topic": "Fatigue",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5324_2",
+        "topic": "Fatigue",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5324_3",
+        "topic": "Fatigue",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5324_4",
+        "topic": "Fatigue",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5654_1",
+        "topic": "Female Infertility",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5654_2",
+        "topic": "Female Infertility",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1300_1",
+        "topic": "Fetal Alcohol Spectrum Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1300_2",
+        "topic": "Fetal Alcohol Spectrum Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1300_3",
+        "topic": "Fetal Alcohol Spectrum Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6057_1",
+        "topic": "Fetal Health and Development",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "511_1",
+        "topic": "Fever",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "511_2",
+        "topic": "Fever",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "32_1",
+        "topic": "Fibromyalgia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "32_2",
+        "topic": "Fibromyalgia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "32_3",
+        "topic": "Fibromyalgia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "32_4",
+        "topic": "Fibromyalgia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "32_5",
+        "topic": "Fibromyalgia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "32_6",
+        "topic": "Fibromyalgia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1609_1",
+        "topic": "Fifth Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1609_2",
+        "topic": "Fifth Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1609_3",
+        "topic": "Fifth Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1609_4",
+        "topic": "Fifth Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1609_5",
+        "topic": "Fifth Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3186_1",
+        "topic": "Financial Assistance",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5356_1",
+        "topic": "Finger Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "536_1",
+        "topic": "Fire Safety",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "240_1",
+        "topic": "First Aid",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "240_2",
+        "topic": "First Aid",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "240_3",
+        "topic": "First Aid",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "240_4",
+        "topic": "First Aid",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3054_1",
+        "topic": "Fistulas",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4596_1",
+        "topic": "Floods",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "299_1",
+        "topic": "Flu",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "299_2",
+        "topic": "Flu",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "299_3",
+        "topic": "Flu",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "299_4",
+        "topic": "Flu",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "299_5",
+        "topic": "Flu",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6236_1",
+        "topic": "Flu Shot",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6236_2",
+        "topic": "Flu Shot",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6236_3",
+        "topic": "Flu Shot",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6236_4",
+        "topic": "Flu Shot",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6236_5",
+        "topic": "Flu Shot",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6236_6",
+        "topic": "Flu Shot",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4224_1",
+        "topic": "Fluid and Electrolyte Balance",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4224_2",
+        "topic": "Fluid and Electrolyte Balance",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4224_3",
+        "topic": "Fluid and Electrolyte Balance",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4224_4",
+        "topic": "Fluid and Electrolyte Balance",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4224_5",
+        "topic": "Fluid and Electrolyte Balance",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1611_1",
+        "topic": "Folic Acid",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1256_1",
+        "topic": "Food Allergy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1256_2",
+        "topic": "Food Allergy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1256_3",
+        "topic": "Food Allergy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1256_4",
+        "topic": "Food Allergy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1256_5",
+        "topic": "Food Allergy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1256_6",
+        "topic": "Food Allergy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3756_1",
+        "topic": "Food Labeling",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3756_2",
+        "topic": "Food Labeling",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1434_1",
+        "topic": "Food Safety",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "254_1",
+        "topic": "Foodborne Illness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "254_2",
+        "topic": "Foodborne Illness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1327_1",
+        "topic": "Foot Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "508_1",
+        "topic": "Foot Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5607_1",
+        "topic": "Foreign Bodies",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "257_1",
+        "topic": "Fractures",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "257_2",
+        "topic": "Fractures",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "257_3",
+        "topic": "Fractures",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "257_4",
+        "topic": "Fractures",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "257_5",
+        "topic": "Fractures",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "257_6",
+        "topic": "Fractures",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3690_1",
+        "topic": "Fragile X Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4359_1",
+        "topic": "Friedreich Ataxia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5829_1",
+        "topic": "Frostbite",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5829_2",
+        "topic": "Frostbite",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "258_1",
+        "topic": "Fungal Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6155_1",
+        "topic": "G6PD Deficiency",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4645_1",
+        "topic": "Gallbladder Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "259_1",
+        "topic": "Gallbladder Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4643_1",
+        "topic": "Gallstones",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5580_1",
+        "topic": "Gangrene",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4291_1",
+        "topic": "Gas",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3056_1",
+        "topic": "Gastroenteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3056_2",
+        "topic": "Gastroenteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3056_3",
+        "topic": "Gastroenteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3056_4",
+        "topic": "Gastroenteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3056_5",
+        "topic": "Gastroenteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1308_1",
+        "topic": "Gastrointestinal Bleeding",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1308_2",
+        "topic": "Gastrointestinal Bleeding",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1523_1",
+        "topic": "Gaucher Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1523_2",
+        "topic": "Gaucher Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1454_1",
+        "topic": "Genes and Gene Therapy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1454_2",
+        "topic": "Genes and Gene Therapy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1454_3",
+        "topic": "Genes and Gene Therapy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1454_4",
+        "topic": "Genes and Gene Therapy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1454_5",
+        "topic": "Genes and Gene Therapy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3117_1",
+        "topic": "Genetic Brain Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3811_1",
+        "topic": "Genetic Counseling",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "33_1",
+        "topic": "Genetic Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "33_2",
+        "topic": "Genetic Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "33_3",
+        "topic": "Genetic Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "33_4",
+        "topic": "Genetic Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "262_1",
+        "topic": "Genetic Testing",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "262_2",
+        "topic": "Genetic Testing",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "262_3",
+        "topic": "Genetic Testing",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "262_4",
+        "topic": "Genetic Testing",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "262_5",
+        "topic": "Genetic Testing",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "262_6",
+        "topic": "Genetic Testing",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "262_7",
+        "topic": "Genetic Testing",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5863_1",
+        "topic": "Genital Herpes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5863_2",
+        "topic": "Genital Herpes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4322_1",
+        "topic": "Genital Warts",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4322_2",
+        "topic": "Genital Warts",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4322_3",
+        "topic": "Genital Warts",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "512_1",
+        "topic": "GERD",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "512_2",
+        "topic": "GERD",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "512_3",
+        "topic": "GERD",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "512_4",
+        "topic": "GERD",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4182_1",
+        "topic": "Germs and Hygiene",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4182_2",
+        "topic": "Germs and Hygiene",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4182_3",
+        "topic": "Germs and Hygiene",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5615_1",
+        "topic": "Giant Cell Arteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5615_2",
+        "topic": "Giant Cell Arteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5615_3",
+        "topic": "Giant Cell Arteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5615_4",
+        "topic": "Giant Cell Arteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5615_5",
+        "topic": "Giant Cell Arteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5615_6",
+        "topic": "Giant Cell Arteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5615_7",
+        "topic": "Giant Cell Arteritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1258_1",
+        "topic": "Giardia Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1258_2",
+        "topic": "Giardia Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "42_1",
+        "topic": "Glaucoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "42_2",
+        "topic": "Glaucoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "42_3",
+        "topic": "Glaucoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "42_4",
+        "topic": "Glaucoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "42_5",
+        "topic": "Glaucoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "42_6",
+        "topic": "Glaucoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3738_1",
+        "topic": "Global Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3738_2",
+        "topic": "Global Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6244_1",
+        "topic": "Gluten Sensitivity",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6244_2",
+        "topic": "Gluten Sensitivity",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6244_3",
+        "topic": "Gluten Sensitivity",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3019_1",
+        "topic": "Gonorrhea",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3019_2",
+        "topic": "Gonorrhea",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "264_1",
+        "topic": "Gout",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "264_2",
+        "topic": "Gout",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "264_3",
+        "topic": "Gout",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "264_4",
+        "topic": "Gout",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "264_5",
+        "topic": "Gout",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "264_6",
+        "topic": "Gout",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "264_7",
+        "topic": "Gout",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1447_1",
+        "topic": "Granulomatosis with Polyangiitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "265_1",
+        "topic": "Growth Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6681_1",
+        "topic": "Guide to Good Posture",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6681_2",
+        "topic": "Guide to Good Posture",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6681_3",
+        "topic": "Guide to Good Posture",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6681_4",
+        "topic": "Guide to Good Posture",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1234_1",
+        "topic": "Guillain-Barre Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "266_1",
+        "topic": "Gum Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5188_1",
+        "topic": "H1N1 Flu (Swine Flu)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5188_2",
+        "topic": "H1N1 Flu (Swine Flu)",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5968_1",
+        "topic": "Haemophilus Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5282_1",
+        "topic": "Hair Loss",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "531_1",
+        "topic": "Hair Problems",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "507_1",
+        "topic": "Hand Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3217_1",
+        "topic": "Hantavirus Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3217_2",
+        "topic": "Hantavirus Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4746_1",
+        "topic": "Hay Fever",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6785_1",
+        "topic": "HDL: The \"Good\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6785_2",
+        "topic": "HDL: The \"Good\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6785_3",
+        "topic": "HDL: The \"Good\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6785_4",
+        "topic": "HDL: The \"Good\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6785_5",
+        "topic": "HDL: The \"Good\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "330_1",
+        "topic": "Head and Neck Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "330_2",
+        "topic": "Head and Neck Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "330_3",
+        "topic": "Head and Neck Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "330_4",
+        "topic": "Head and Neck Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5825_1",
+        "topic": "Head Injuries",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5825_2",
+        "topic": "Head Injuries",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "272_1",
+        "topic": "Head Lice",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "272_2",
+        "topic": "Head Lice",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "272_3",
+        "topic": "Head Lice",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "272_4",
+        "topic": "Head Lice",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "272_5",
+        "topic": "Head Lice",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "272_6",
+        "topic": "Head Lice",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "273_1",
+        "topic": "Headache",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4751_1",
+        "topic": "Health Checkup",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4578_1",
+        "topic": "Health Disparities",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "486_1",
+        "topic": "Health Facilities",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "724_1",
+        "topic": "Health Fraud",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "724_2",
+        "topic": "Health Fraud",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "724_3",
+        "topic": "Health Fraud",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "274_1",
+        "topic": "Health Insurance",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4565_1",
+        "topic": "Health Literacy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4565_2",
+        "topic": "Health Literacy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4565_3",
+        "topic": "Health Literacy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1483_1",
+        "topic": "Health Occupations",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1105_1",
+        "topic": "Health Problems in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1105_2",
+        "topic": "Health Problems in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1105_3",
+        "topic": "Health Problems in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1105_4",
+        "topic": "Health Problems in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6543_1",
+        "topic": "Health Risks of an Inactive Lifestyle",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6543_2",
+        "topic": "Health Risks of an Inactive Lifestyle",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6543_3",
+        "topic": "Health Risks of an Inactive Lifestyle",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6543_4",
+        "topic": "Health Risks of an Inactive Lifestyle",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6543_5",
+        "topic": "Health Risks of an Inactive Lifestyle",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6543_6",
+        "topic": "Health Risks of an Inactive Lifestyle",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6543_7",
+        "topic": "Health Risks of an Inactive Lifestyle",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4482_1",
+        "topic": "Health Screening",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "275_1",
+        "topic": "Health Statistics",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5704_1",
+        "topic": "Healthy Aging",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5704_2",
+        "topic": "Healthy Aging",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1597_1",
+        "topic": "Healthy Living",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1597_2",
+        "topic": "Healthy Living",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6469_1",
+        "topic": "Healthy Sleep",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6469_2",
+        "topic": "Healthy Sleep",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6469_3",
+        "topic": "Healthy Sleep",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6469_4",
+        "topic": "Healthy Sleep",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6469_5",
+        "topic": "Healthy Sleep",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6469_6",
+        "topic": "Healthy Sleep",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6469_7",
+        "topic": "Healthy Sleep",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6469_8",
+        "topic": "Healthy Sleep",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5216_1",
+        "topic": "Hearing Aids",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5216_2",
+        "topic": "Hearing Aids",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "204_1",
+        "topic": "Hearing Disorders and Deafness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "204_2",
+        "topic": "Hearing Disorders and Deafness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "204_3",
+        "topic": "Hearing Disorders and Deafness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "204_4",
+        "topic": "Hearing Disorders and Deafness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "204_5",
+        "topic": "Hearing Disorders and Deafness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "204_6",
+        "topic": "Hearing Disorders and Deafness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "204_7",
+        "topic": "Hearing Disorders and Deafness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "204_8",
+        "topic": "Hearing Disorders and Deafness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3693_1",
+        "topic": "Hearing Problems in Children",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5_1",
+        "topic": "Heart Attack",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5_2",
+        "topic": "Heart Attack",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5_3",
+        "topic": "Heart Attack",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5_4",
+        "topic": "Heart Attack",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5_5",
+        "topic": "Heart Attack",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4212_1",
+        "topic": "Heart Disease in Women",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4212_2",
+        "topic": "Heart Disease in Women",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4212_3",
+        "topic": "Heart Disease in Women",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4212_4",
+        "topic": "Heart Disease in Women",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4212_5",
+        "topic": "Heart Disease in Women",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4212_6",
+        "topic": "Heart Disease in Women",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4212_7",
+        "topic": "Heart Disease in Women",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "277_1",
+        "topic": "Heart Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "277_2",
+        "topic": "Heart Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "277_3",
+        "topic": "Heart Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "277_4",
+        "topic": "Heart Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "277_5",
+        "topic": "Heart Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_1",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_2",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_3",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_4",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_5",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_6",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_7",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_8",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_9",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_10",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "199_11",
+        "topic": "Heart Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6452_1",
+        "topic": "Heart Health Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6452_2",
+        "topic": "Heart Health Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6452_3",
+        "topic": "Heart Health Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6452_4",
+        "topic": "Heart Health Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6452_5",
+        "topic": "Heart Health Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6452_6",
+        "topic": "Heart Health Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6452_7",
+        "topic": "Heart Health Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6452_8",
+        "topic": "Heart Health Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6452_9",
+        "topic": "Heart Health Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6452_10",
+        "topic": "Heart Health Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4119_1",
+        "topic": "Heart Surgery",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4119_2",
+        "topic": "Heart Surgery",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4119_3",
+        "topic": "Heart Surgery",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4119_4",
+        "topic": "Heart Surgery",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "278_1",
+        "topic": "Heart Transplantation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "279_1",
+        "topic": "Heart Valve Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "279_2",
+        "topic": "Heart Valve Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "279_3",
+        "topic": "Heart Valve Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "279_4",
+        "topic": "Heart Valve Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "279_5",
+        "topic": "Heart Valve Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "279_6",
+        "topic": "Heart Valve Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "279_7",
+        "topic": "Heart Valve Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "279_8",
+        "topic": "Heart Valve Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1653_1",
+        "topic": "Heartburn",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "280_1",
+        "topic": "Heat Illness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "280_2",
+        "topic": "Heat Illness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3650_1",
+        "topic": "Heel Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6078_1",
+        "topic": "Helicobacter pylori Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6078_2",
+        "topic": "Helicobacter pylori Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6078_3",
+        "topic": "Helicobacter pylori Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1220_1",
+        "topic": "Hemochromatosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3115_1",
+        "topic": "Hemophilia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3115_2",
+        "topic": "Hemophilia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3115_3",
+        "topic": "Hemophilia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3115_4",
+        "topic": "Hemophilia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3115_5",
+        "topic": "Hemophilia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3115_6",
+        "topic": "Hemophilia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3115_7",
+        "topic": "Hemophilia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3115_8",
+        "topic": "Hemophilia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3115_9",
+        "topic": "Hemophilia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1652_1",
+        "topic": "Hemorrhagic Fevers",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6263_1",
+        "topic": "Hemorrhagic Stroke",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6263_2",
+        "topic": "Hemorrhagic Stroke",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6263_3",
+        "topic": "Hemorrhagic Stroke",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6263_4",
+        "topic": "Hemorrhagic Stroke",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1226_1",
+        "topic": "Hemorrhoids",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1226_2",
+        "topic": "Hemorrhoids",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1226_3",
+        "topic": "Hemorrhoids",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1226_4",
+        "topic": "Hemorrhoids",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1226_5",
+        "topic": "Hemorrhoids",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1226_6",
+        "topic": "Hemorrhoids",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "109_1",
+        "topic": "Hepatitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "109_2",
+        "topic": "Hepatitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "109_3",
+        "topic": "Hepatitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "109_4",
+        "topic": "Hepatitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "109_5",
+        "topic": "Hepatitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "109_6",
+        "topic": "Hepatitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1686_1",
+        "topic": "Hepatitis A",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1686_2",
+        "topic": "Hepatitis A",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1686_3",
+        "topic": "Hepatitis A",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1686_4",
+        "topic": "Hepatitis A",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1686_5",
+        "topic": "Hepatitis A",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1687_1",
+        "topic": "Hepatitis B",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1687_2",
+        "topic": "Hepatitis B",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1687_3",
+        "topic": "Hepatitis B",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1687_4",
+        "topic": "Hepatitis B",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1687_5",
+        "topic": "Hepatitis B",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1687_6",
+        "topic": "Hepatitis B",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1687_7",
+        "topic": "Hepatitis B",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1687_8",
+        "topic": "Hepatitis B",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1286_1",
+        "topic": "Hepatitis C",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1286_2",
+        "topic": "Hepatitis C",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1286_3",
+        "topic": "Hepatitis C",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1286_4",
+        "topic": "Hepatitis C",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1286_5",
+        "topic": "Hepatitis C",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1286_6",
+        "topic": "Hepatitis C",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1286_7",
+        "topic": "Hepatitis C",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1286_8",
+        "topic": "Hepatitis C",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1246_1",
+        "topic": "Herbal Medicine",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "283_1",
+        "topic": "Hernia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "284_1",
+        "topic": "Herniated Disk",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "285_1",
+        "topic": "Heroin",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "285_2",
+        "topic": "Heroin",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "285_3",
+        "topic": "Heroin",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "285_4",
+        "topic": "Heroin",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "285_5",
+        "topic": "Heroin",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "285_6",
+        "topic": "Heroin",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "286_1",
+        "topic": "Herpes Simplex",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4370_1",
+        "topic": "Hiatal Hernia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4370_2",
+        "topic": "Hiatal Hernia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6084_1",
+        "topic": "Hiccups",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6084_2",
+        "topic": "Hiccups",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4363_1",
+        "topic": "Hidradenitis Suppurativa",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4363_2",
+        "topic": "Hidradenitis Suppurativa",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4363_3",
+        "topic": "Hidradenitis Suppurativa",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4363_4",
+        "topic": "Hidradenitis Suppurativa",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4363_5",
+        "topic": "Hidradenitis Suppurativa",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "34_1",
+        "topic": "High Blood Pressure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "34_2",
+        "topic": "High Blood Pressure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "34_3",
+        "topic": "High Blood Pressure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "34_4",
+        "topic": "High Blood Pressure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1508_1",
+        "topic": "High Blood Pressure in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1508_2",
+        "topic": "High Blood Pressure in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1508_3",
+        "topic": "High Blood Pressure in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1508_4",
+        "topic": "High Blood Pressure in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1508_5",
+        "topic": "High Blood Pressure in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1508_6",
+        "topic": "High Blood Pressure in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1508_7",
+        "topic": "High Blood Pressure in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1508_8",
+        "topic": "High Blood Pressure in Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6907_1",
+        "topic": "High Cholesterol in Children and Teens",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6907_2",
+        "topic": "High Cholesterol in Children and Teens",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6907_3",
+        "topic": "High Cholesterol in Children and Teens",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6907_4",
+        "topic": "High Cholesterol in Children and Teens",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6907_5",
+        "topic": "High Cholesterol in Children and Teens",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6907_6",
+        "topic": "High Cholesterol in Children and Teens",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "287_1",
+        "topic": "Hip Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "287_2",
+        "topic": "Hip Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3922_1",
+        "topic": "Hip Replacement",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3922_2",
+        "topic": "Hip Replacement",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5632_1",
+        "topic": "Histoplasmosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5632_2",
+        "topic": "Histoplasmosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5632_3",
+        "topic": "Histoplasmosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5632_4",
+        "topic": "Histoplasmosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1_1",
+        "topic": "HIV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1_2",
+        "topic": "HIV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1_3",
+        "topic": "HIV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1_4",
+        "topic": "HIV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1_5",
+        "topic": "HIV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1_6",
+        "topic": "HIV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1_7",
+        "topic": "HIV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1_8",
+        "topic": "HIV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1503_1",
+        "topic": "HIV and Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1503_2",
+        "topic": "HIV and Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1503_3",
+        "topic": "HIV and Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1503_4",
+        "topic": "HIV and Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1470_1",
+        "topic": "HIV and Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1470_2",
+        "topic": "HIV and Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5737_1",
+        "topic": "HIV in Women",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5737_2",
+        "topic": "HIV in Women",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5737_3",
+        "topic": "HIV in Women",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4287_1",
+        "topic": "HIV Medicines",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4287_2",
+        "topic": "HIV Medicines",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4287_3",
+        "topic": "HIV Medicines",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4287_4",
+        "topic": "HIV Medicines",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4287_5",
+        "topic": "HIV Medicines",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4287_6",
+        "topic": "HIV Medicines",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4287_7",
+        "topic": "HIV Medicines",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7347_1",
+        "topic": "HIV: PrEP and PEP",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7347_2",
+        "topic": "HIV: PrEP and PEP",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7347_3",
+        "topic": "HIV: PrEP and PEP",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7347_4",
+        "topic": "HIV: PrEP and PEP",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7347_5",
+        "topic": "HIV: PrEP and PEP",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7347_6",
+        "topic": "HIV: PrEP and PEP",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7347_7",
+        "topic": "HIV: PrEP and PEP",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "289_1",
+        "topic": "Hives",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1262_1",
+        "topic": "Hodgkin Lymphoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1262_2",
+        "topic": "Hodgkin Lymphoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1262_3",
+        "topic": "Hodgkin Lymphoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1262_4",
+        "topic": "Hodgkin Lymphoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1659_1",
+        "topic": "Home Care Services",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3536_1",
+        "topic": "Homelessness and Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3536_2",
+        "topic": "Homelessness and Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1610_1",
+        "topic": "Hormone Therapy for Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1610_2",
+        "topic": "Hormone Therapy for Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1610_3",
+        "topic": "Hormone Therapy for Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1610_4",
+        "topic": "Hormone Therapy for Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1499_1",
+        "topic": "Hormones",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1355_1",
+        "topic": "Hospice Care",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1463_1",
+        "topic": "Household Products",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6603_1",
+        "topic": "How Much Exercise Do I Need?",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6603_2",
+        "topic": "How Much Exercise Do I Need?",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6603_3",
+        "topic": "How Much Exercise Do I Need?",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6603_4",
+        "topic": "How Much Exercise Do I Need?",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6603_5",
+        "topic": "How Much Exercise Do I Need?",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6603_6",
+        "topic": "How Much Exercise Do I Need?",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7407_1",
+        "topic": "How to Improve Mental Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7407_2",
+        "topic": "How to Improve Mental Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6809_1",
+        "topic": "How to Lower Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6809_2",
+        "topic": "How to Lower Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6809_3",
+        "topic": "How to Lower Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6809_4",
+        "topic": "How to Lower Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6809_5",
+        "topic": "How to Lower Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6809_6",
+        "topic": "How to Lower Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6807_1",
+        "topic": "How to Lower Cholesterol with Diet",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6807_2",
+        "topic": "How to Lower Cholesterol with Diet",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6807_3",
+        "topic": "How to Lower Cholesterol with Diet",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6807_4",
+        "topic": "How to Lower Cholesterol with Diet",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6807_5",
+        "topic": "How to Lower Cholesterol with Diet",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6807_6",
+        "topic": "How to Lower Cholesterol with Diet",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6807_7",
+        "topic": "How to Lower Cholesterol with Diet",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6807_8",
+        "topic": "How to Lower Cholesterol with Diet",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6807_9",
+        "topic": "How to Lower Cholesterol with Diet",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6661_1",
+        "topic": "How to Prevent Diabetes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6661_2",
+        "topic": "How to Prevent Diabetes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6661_3",
+        "topic": "How to Prevent Diabetes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6661_4",
+        "topic": "How to Prevent Diabetes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1598_1",
+        "topic": "How to Prevent Heart Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1598_2",
+        "topic": "How to Prevent Heart Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1598_3",
+        "topic": "How to Prevent Heart Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1598_4",
+        "topic": "How to Prevent Heart Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6450_1",
+        "topic": "How to Prevent High Blood Pressure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6450_2",
+        "topic": "How to Prevent High Blood Pressure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6450_3",
+        "topic": "How to Prevent High Blood Pressure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6450_4",
+        "topic": "How to Prevent High Blood Pressure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6450_5",
+        "topic": "How to Prevent High Blood Pressure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1715_1",
+        "topic": "HPV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1715_2",
+        "topic": "HPV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1715_3",
+        "topic": "HPV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1715_4",
+        "topic": "HPV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1715_5",
+        "topic": "HPV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1715_6",
+        "topic": "HPV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1715_7",
+        "topic": "HPV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1218_1",
+        "topic": "Huntington's Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4614_1",
+        "topic": "Hurricanes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "607_1",
+        "topic": "Hydrocephalus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "607_2",
+        "topic": "Hydrocephalus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6125_1",
+        "topic": "Hyperglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6125_2",
+        "topic": "Hyperglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6125_3",
+        "topic": "Hyperglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6125_4",
+        "topic": "Hyperglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6125_5",
+        "topic": "Hyperglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6125_6",
+        "topic": "Hyperglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6177_1",
+        "topic": "Hyperthyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6177_2",
+        "topic": "Hyperthyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6177_3",
+        "topic": "Hyperthyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6177_4",
+        "topic": "Hyperthyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6177_5",
+        "topic": "Hyperthyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6177_6",
+        "topic": "Hyperthyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6177_7",
+        "topic": "Hyperthyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1264_1",
+        "topic": "Hypoglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1264_2",
+        "topic": "Hypoglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1264_3",
+        "topic": "Hypoglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1264_4",
+        "topic": "Hypoglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1264_5",
+        "topic": "Hypoglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1264_6",
+        "topic": "Hypoglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1264_7",
+        "topic": "Hypoglycemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "291_1",
+        "topic": "Hypothermia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6175_1",
+        "topic": "Hypothyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6175_2",
+        "topic": "Hypothyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6175_3",
+        "topic": "Hypothyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6175_4",
+        "topic": "Hypothyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6175_5",
+        "topic": "Hypothyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6175_6",
+        "topic": "Hypothyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6175_7",
+        "topic": "Hypothyroidism",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "292_1",
+        "topic": "Hysterectomy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "292_2",
+        "topic": "Hysterectomy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "292_3",
+        "topic": "Hysterectomy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "292_4",
+        "topic": "Hysterectomy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "292_5",
+        "topic": "Hysterectomy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "295_1",
+        "topic": "Immune System and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "295_2",
+        "topic": "Immune System and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "295_3",
+        "topic": "Immune System and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "295_4",
+        "topic": "Immune System and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "295_5",
+        "topic": "Immune System and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4911_1",
+        "topic": "Impaired Driving",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1253_1",
+        "topic": "Impetigo",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4293_1",
+        "topic": "Indigestion",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1537_1",
+        "topic": "Indoor Air Pollution",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1549_1",
+        "topic": "Infant and Newborn Care",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1548_1",
+        "topic": "Infant and Newborn Development",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3750_1",
+        "topic": "Infant and Newborn Nutrition",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3750_2",
+        "topic": "Infant and Newborn Nutrition",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3750_3",
+        "topic": "Infant and Newborn Nutrition",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3040_1",
+        "topic": "Infection Control",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3154_1",
+        "topic": "Infections and Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3154_2",
+        "topic": "Infections and Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3154_3",
+        "topic": "Infections and Pregnancy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5668_1",
+        "topic": "Infectious Arthritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5668_2",
+        "topic": "Infectious Arthritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "513_1",
+        "topic": "Infectious Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "513_2",
+        "topic": "Infectious Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "513_3",
+        "topic": "Infectious Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "513_4",
+        "topic": "Infectious Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "298_1",
+        "topic": "Infectious Mononucleosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "298_2",
+        "topic": "Infectious Mononucleosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "298_3",
+        "topic": "Infectious Mononucleosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "298_4",
+        "topic": "Infectious Mononucleosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "298_5",
+        "topic": "Infectious Mononucleosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "298_6",
+        "topic": "Infectious Mononucleosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "298_7",
+        "topic": "Infectious Mononucleosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "250_1",
+        "topic": "Infertility",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "250_2",
+        "topic": "Infertility",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "250_3",
+        "topic": "Infertility",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "250_4",
+        "topic": "Infertility",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4157_1",
+        "topic": "Inhalants",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4157_2",
+        "topic": "Inhalants",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4157_3",
+        "topic": "Inhalants",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4157_4",
+        "topic": "Inhalants",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4157_5",
+        "topic": "Inhalants",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4157_6",
+        "topic": "Inhalants",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6081_1",
+        "topic": "Inhalation Injuries",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6081_2",
+        "topic": "Inhalation Injuries",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6081_3",
+        "topic": "Inhalation Injuries",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "526_1",
+        "topic": "Insect Bites and Stings",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6055_1",
+        "topic": "Insomnia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6055_2",
+        "topic": "Insomnia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6055_3",
+        "topic": "Insomnia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6055_4",
+        "topic": "Insomnia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6055_5",
+        "topic": "Insomnia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6055_6",
+        "topic": "Insomnia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1274_1",
+        "topic": "Interstitial Cystitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1274_2",
+        "topic": "Interstitial Cystitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5597_1",
+        "topic": "Interstitial Lung Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3652_1",
+        "topic": "Intestinal Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5275_1",
+        "topic": "Intestinal Obstruction",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "514_1",
+        "topic": "Intimate Partner Violence",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "514_2",
+        "topic": "Intimate Partner Violence",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "514_3",
+        "topic": "Intimate Partner Violence",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "514_4",
+        "topic": "Intimate Partner Violence",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "514_5",
+        "topic": "Intimate Partner Violence",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "514_6",
+        "topic": "Intimate Partner Violence",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5542_1",
+        "topic": "Iron",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5542_2",
+        "topic": "Iron",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5542_3",
+        "topic": "Iron",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5542_4",
+        "topic": "Iron",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "614_1",
+        "topic": "Irritable Bowel Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "614_2",
+        "topic": "Irritable Bowel Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6248_1",
+        "topic": "Ischemic Stroke",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6248_2",
+        "topic": "Ischemic Stroke",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6248_3",
+        "topic": "Ischemic Stroke",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6248_4",
+        "topic": "Ischemic Stroke",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6248_5",
+        "topic": "Ischemic Stroke",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1511_1",
+        "topic": "Islet Cell Transplantation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1511_2",
+        "topic": "Islet Cell Transplantation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1511_3",
+        "topic": "Islet Cell Transplantation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3067_1",
+        "topic": "Itching",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3067_2",
+        "topic": "Itching",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4452_1",
+        "topic": "Jaundice",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5536_1",
+        "topic": "Jaw Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5536_2",
+        "topic": "Jaw Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4621_1",
+        "topic": "Joint Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4621_2",
+        "topic": "Joint Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4621_3",
+        "topic": "Joint Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4621_4",
+        "topic": "Joint Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4621_5",
+        "topic": "Joint Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4621_6",
+        "topic": "Joint Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4621_7",
+        "topic": "Joint Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1292_1",
+        "topic": "Juvenile Arthritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1292_2",
+        "topic": "Juvenile Arthritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1292_3",
+        "topic": "Juvenile Arthritis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "481_1",
+        "topic": "Kaposi Sarcoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "481_2",
+        "topic": "Kaposi Sarcoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "481_3",
+        "topic": "Kaposi Sarcoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "481_4",
+        "topic": "Kaposi Sarcoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "481_5",
+        "topic": "Kaposi Sarcoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4921_1",
+        "topic": "Kawasaki Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4921_2",
+        "topic": "Kawasaki Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4921_3",
+        "topic": "Kawasaki Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4921_4",
+        "topic": "Kawasaki Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4921_5",
+        "topic": "Kawasaki Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "301_1",
+        "topic": "Kidney Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5808_1",
+        "topic": "Kidney Cysts",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5808_2",
+        "topic": "Kidney Cysts",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "91_1",
+        "topic": "Kidney Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "91_2",
+        "topic": "Kidney Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "302_1",
+        "topic": "Kidney Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "302_2",
+        "topic": "Kidney Failure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1224_1",
+        "topic": "Kidney Stones",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6382_1",
+        "topic": "Kidney Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6382_2",
+        "topic": "Kidney Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1299_1",
+        "topic": "Kidney Transplantation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1524_1",
+        "topic": "Klinefelter Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1524_2",
+        "topic": "Klinefelter Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1524_3",
+        "topic": "Klinefelter Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1524_4",
+        "topic": "Klinefelter Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "304_1",
+        "topic": "Knee Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3924_1",
+        "topic": "Knee Replacement",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3924_2",
+        "topic": "Knee Replacement",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3924_3",
+        "topic": "Knee Replacement",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3924_4",
+        "topic": "Knee Replacement",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3924_5",
+        "topic": "Knee Replacement",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "210_1",
+        "topic": "Laboratory Tests",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "898_1",
+        "topic": "Lactose Intolerance",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1404_1",
+        "topic": "Laser Eye Surgery",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1439_1",
+        "topic": "Latex Allergy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6783_1",
+        "topic": "LDL: The \"Bad\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6783_2",
+        "topic": "LDL: The \"Bad\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6783_3",
+        "topic": "LDL: The \"Bad\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6783_4",
+        "topic": "LDL: The \"Bad\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6783_5",
+        "topic": "LDL: The \"Bad\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6783_6",
+        "topic": "LDL: The \"Bad\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6783_7",
+        "topic": "LDL: The \"Bad\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6783_8",
+        "topic": "LDL: The \"Bad\" Cholesterol",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "608_1",
+        "topic": "Lead Poisoning",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "608_2",
+        "topic": "Lead Poisoning",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "306_1",
+        "topic": "Learning Disabilities",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "306_2",
+        "topic": "Learning Disabilities",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "306_3",
+        "topic": "Learning Disabilities",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "306_4",
+        "topic": "Learning Disabilities",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "509_1",
+        "topic": "Leg Injuries and Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1526_1",
+        "topic": "Legionnaires' Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1526_2",
+        "topic": "Legionnaires' Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1526_3",
+        "topic": "Legionnaires' Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1526_4",
+        "topic": "Legionnaires' Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1526_5",
+        "topic": "Legionnaires' Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1526_6",
+        "topic": "Legionnaires' Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3748_1",
+        "topic": "Leishmaniasis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5620_1",
+        "topic": "Leukemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5620_2",
+        "topic": "Leukemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5620_3",
+        "topic": "Leukemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5620_4",
+        "topic": "Leukemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5620_5",
+        "topic": "Leukemia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1718_1",
+        "topic": "Leukodystrophies",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1718_2",
+        "topic": "Leukodystrophies",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1718_3",
+        "topic": "Leukodystrophies",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1718_4",
+        "topic": "Leukodystrophies",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4070_1",
+        "topic": "Lewy Body Dementia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4070_2",
+        "topic": "Lewy Body Dementia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4070_3",
+        "topic": "Lewy Body Dementia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4070_4",
+        "topic": "Lewy Body Dementia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4070_5",
+        "topic": "Lewy Body Dementia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4070_6",
+        "topic": "Lewy Body Dementia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4070_7",
+        "topic": "Lewy Body Dementia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4070_8",
+        "topic": "Lewy Body Dementia",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "518_1",
+        "topic": "Limb Loss",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6387_1",
+        "topic": "Lipid Metabolism Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6387_2",
+        "topic": "Lipid Metabolism Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6387_3",
+        "topic": "Lipid Metabolism Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1241_1",
+        "topic": "Listeria Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "309_1",
+        "topic": "Liver Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "310_1",
+        "topic": "Liver Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "311_1",
+        "topic": "Liver Transplantation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1502_1",
+        "topic": "Living with HIV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1502_2",
+        "topic": "Living with HIV",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7807_1",
+        "topic": "Long COVID",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7807_2",
+        "topic": "Long COVID",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7807_3",
+        "topic": "Long COVID",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7807_4",
+        "topic": "Long COVID",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "7807_5",
+        "topic": "Long COVID",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1225_1",
+        "topic": "Low Blood Pressure",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "86_1",
+        "topic": "Lung Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "86_2",
+        "topic": "Lung Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "86_3",
+        "topic": "Lung Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "86_4",
+        "topic": "Lung Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "86_5",
+        "topic": "Lung Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "86_6",
+        "topic": "Lung Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "86_7",
+        "topic": "Lung Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "484_1",
+        "topic": "Lung Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "312_1",
+        "topic": "Lung Transplantation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_1",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_2",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_3",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_4",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_5",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_6",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_7",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_8",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_9",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_10",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "82_11",
+        "topic": "Lupus",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "84_1",
+        "topic": "Lyme Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "84_2",
+        "topic": "Lyme Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "84_3",
+        "topic": "Lyme Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "84_4",
+        "topic": "Lyme Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "84_5",
+        "topic": "Lyme Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "84_6",
+        "topic": "Lyme Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "84_7",
+        "topic": "Lyme Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "591_1",
+        "topic": "Lymphatic Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4610_1",
+        "topic": "Lymphedema",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "117_1",
+        "topic": "Lymphoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "117_2",
+        "topic": "Lymphoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "117_3",
+        "topic": "Lymphoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "313_1",
+        "topic": "Macular Degeneration",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "313_2",
+        "topic": "Macular Degeneration",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "313_3",
+        "topic": "Macular Degeneration",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "313_4",
+        "topic": "Macular Degeneration",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5459_1",
+        "topic": "Malabsorption Syndromes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "315_1",
+        "topic": "Malaria",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3577_1",
+        "topic": "Male Breast Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5656_1",
+        "topic": "Male Infertility",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5461_1",
+        "topic": "Malnutrition",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5461_2",
+        "topic": "Malnutrition",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5461_3",
+        "topic": "Malnutrition",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5461_4",
+        "topic": "Malnutrition",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1263_1",
+        "topic": "Mammography",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1263_2",
+        "topic": "Mammography",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1263_3",
+        "topic": "Mammography",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1263_4",
+        "topic": "Mammography",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1114_1",
+        "topic": "Managed Care",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1114_2",
+        "topic": "Managed Care",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "939_1",
+        "topic": "Marfan Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3752_1",
+        "topic": "Mastectomy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3752_2",
+        "topic": "Mastectomy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3752_3",
+        "topic": "Mastectomy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "318_1",
+        "topic": "Measles",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1453_1",
+        "topic": "Medicaid",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4154_1",
+        "topic": "Medical Device Safety",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5526_1",
+        "topic": "Medical Ethics",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5526_2",
+        "topic": "Medical Ethics",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1257_1",
+        "topic": "Medicare",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5719_1",
+        "topic": "Medication Errors",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "31_1",
+        "topic": "Medicines",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "31_2",
+        "topic": "Medicines",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6005_1",
+        "topic": "Medicines and Children",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6005_2",
+        "topic": "Medicines and Children",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "321_1",
+        "topic": "Melanoma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1452_1",
+        "topic": "Memory",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1452_2",
+        "topic": "Memory",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "322_1",
+        "topic": "Men's Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "322_2",
+        "topic": "Men's Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1674_1",
+        "topic": "Meniere's Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1674_2",
+        "topic": "Meniere's Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "324_1",
+        "topic": "Meningitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "324_2",
+        "topic": "Meningitis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5651_1",
+        "topic": "Meningococcal Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5651_2",
+        "topic": "Meningococcal Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5651_3",
+        "topic": "Meningococcal Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5651_4",
+        "topic": "Meningococcal Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5651_5",
+        "topic": "Meningococcal Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5651_6",
+        "topic": "Meningococcal Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5651_7",
+        "topic": "Meningococcal Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5651_8",
+        "topic": "Meningococcal Disease",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "62_1",
+        "topic": "Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "62_2",
+        "topic": "Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "62_3",
+        "topic": "Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "62_4",
+        "topic": "Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "62_5",
+        "topic": "Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "62_6",
+        "topic": "Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "62_7",
+        "topic": "Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "62_8",
+        "topic": "Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "62_9",
+        "topic": "Menopause",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "325_1",
+        "topic": "Menstruation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "325_2",
+        "topic": "Menstruation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "325_3",
+        "topic": "Menstruation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "325_4",
+        "topic": "Menstruation",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5676_1",
+        "topic": "Mental Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5676_2",
+        "topic": "Mental Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5676_3",
+        "topic": "Mental Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5676_4",
+        "topic": "Mental Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "35_1",
+        "topic": "Mental Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "35_2",
+        "topic": "Mental Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "35_3",
+        "topic": "Mental Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "35_4",
+        "topic": "Mental Health",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1436_1",
+        "topic": "Mercury",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4014_1",
+        "topic": "Mesothelioma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4014_2",
+        "topic": "Mesothelioma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1703_1",
+        "topic": "Metabolic Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3528_1",
+        "topic": "Metabolic Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3528_2",
+        "topic": "Metabolic Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3528_3",
+        "topic": "Metabolic Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3528_4",
+        "topic": "Metabolic Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3528_5",
+        "topic": "Metabolic Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3528_6",
+        "topic": "Metabolic Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "134_1",
+        "topic": "Methamphetamine",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3157_1",
+        "topic": "Migraine",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3157_2",
+        "topic": "Migraine",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3157_3",
+        "topic": "Migraine",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3157_4",
+        "topic": "Migraine",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3157_5",
+        "topic": "Migraine",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3157_6",
+        "topic": "Migraine",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3157_7",
+        "topic": "Migraine",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5741_1",
+        "topic": "Mild Cognitive Impairment",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4298_1",
+        "topic": "Minerals",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "515_1",
+        "topic": "Miscarriage",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "515_2",
+        "topic": "Miscarriage",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "515_3",
+        "topic": "Miscarriage",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "515_4",
+        "topic": "Miscarriage",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "515_5",
+        "topic": "Miscarriage",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6391_1",
+        "topic": "Mitochondrial Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6391_2",
+        "topic": "Mitochondrial Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1605_1",
+        "topic": "Mitral Valve Prolapse",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1605_2",
+        "topic": "Mitral Valve Prolapse",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1605_3",
+        "topic": "Mitral Valve Prolapse",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1605_4",
+        "topic": "Mitral Valve Prolapse",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1605_5",
+        "topic": "Mitral Valve Prolapse",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1605_6",
+        "topic": "Mitral Valve Prolapse",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1605_7",
+        "topic": "Mitral Valve Prolapse",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4141_1",
+        "topic": "Mobility Aids",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4141_2",
+        "topic": "Mobility Aids",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1538_1",
+        "topic": "Molds",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4491_1",
+        "topic": "Moles",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6063_1",
+        "topic": "Mood Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6545_1",
+        "topic": "Mosquito Bites",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6545_2",
+        "topic": "Mosquito Bites",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "6545_3",
+        "topic": "Mosquito Bites",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3106_1",
+        "topic": "Motion Sickness",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "155_1",
+        "topic": "Motor Vehicle Safety",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "594_1",
+        "topic": "Mouth Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "594_2",
+        "topic": "Mouth Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "520_1",
+        "topic": "Movement Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "520_2",
+        "topic": "Movement Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_1",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_2",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_3",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_4",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_5",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_6",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_7",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_8",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_9",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_10",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3229_11",
+        "topic": "Mpox",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3953_1",
+        "topic": "MRI Scans",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3953_2",
+        "topic": "MRI Scans",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3953_3",
+        "topic": "MRI Scans",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "3953_4",
+        "topic": "MRI Scans",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4539_1",
+        "topic": "MRSA",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "4539_2",
+        "topic": "MRSA",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "332_1",
+        "topic": "Multiple Myeloma",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "83_1",
+        "topic": "Multiple Sclerosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "83_2",
+        "topic": "Multiple Sclerosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "83_3",
+        "topic": "Multiple Sclerosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "83_4",
+        "topic": "Multiple Sclerosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "83_5",
+        "topic": "Multiple Sclerosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "83_6",
+        "topic": "Multiple Sclerosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "83_7",
+        "topic": "Multiple Sclerosis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "334_1",
+        "topic": "Mumps",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1707_1",
+        "topic": "Muscle Cramps",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1707_2",
+        "topic": "Muscle Cramps",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1707_3",
+        "topic": "Muscle Cramps",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1707_4",
+        "topic": "Muscle Cramps",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "510_1",
+        "topic": "Muscle Disorders",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "335_1",
+        "topic": "Muscular Dystrophy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "335_2",
+        "topic": "Muscular Dystrophy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "335_3",
+        "topic": "Muscular Dystrophy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "335_4",
+        "topic": "Muscular Dystrophy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "335_5",
+        "topic": "Muscular Dystrophy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "335_6",
+        "topic": "Muscular Dystrophy",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "89_1",
+        "topic": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "89_2",
+        "topic": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "89_3",
+        "topic": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "89_4",
+        "topic": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "89_5",
+        "topic": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "89_6",
+        "topic": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "89_7",
+        "topic": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "336_1",
+        "topic": "Myasthenia Gravis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "336_2",
+        "topic": "Myasthenia Gravis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "336_3",
+        "topic": "Myasthenia Gravis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "336_4",
+        "topic": "Myasthenia Gravis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "336_5",
+        "topic": "Myasthenia Gravis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "336_6",
+        "topic": "Myasthenia Gravis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "336_7",
+        "topic": "Myasthenia Gravis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5360_1",
+        "topic": "Mycobacterial Infections",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5550_1",
+        "topic": "Myelodysplastic Syndromes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "5550_2",
+        "topic": "Myelodysplastic Syndromes",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "1617_1",
+        "topic": "Myositis",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "532_1",
+        "topic": "Nail Diseases",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "2720_1",
+        "topic": "Nasal Cancer",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "489_1",
+        "topic": "Nausea and Vomiting",
+        "error": "Embedding generation failed after retries"
+    },
+    {
+        "chunk_id": "489_2",
+        "topic": "Nausea and Vomiting",
+        "error": "Embedding generation failed after retries"
+    }
+]
